@@ -1,0 +1,476 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import pdaoData from '../data/pdao-snapshot.json';
+import rpipsData from '../data/rpips-snapshot.json';
+import historyData from '../data/pdao-history.json';
+import { formatParamValue } from '../lib/abi.ts';
+import { checkGuardrail, VERIFIED_GUARDRAILS } from '../lib/guardrails.ts';
+import { CONTRACT_SPECS, PARAMETER_SPECS } from '../lib/pdao-registry.ts';
+import { STRINGS } from '../lib/i18n.ts';
+
+const t = STRINGS.en;
+const statusOptions = Array.from(new Set(rpipsData.rpips.map((r) => r.status))).sort();
+const stakeholderOptions = ['rETH', 'NO', 'RPL', 'pDAO', 'Megapool', 'Smartnode', 'oDAO', 'Security'];
+const pdaoValues = pdaoData.values as Record<string, { id: string; raw: string; error?: string }>;
+const pdaoContracts = pdaoData.contracts as Record<string, string>;
+
+const outsideCount = PARAMETER_SPECS.filter((p) => {
+  const entry = pdaoValues[p.id];
+  return entry && !entry.error && checkGuardrail(p.id, entry.raw) === 'outside';
+}).length;
+
+const bootPayload = JSON.stringify({
+  pdao: pdaoData,
+  rpips: rpipsData,
+  history: historyData,
+  contracts: CONTRACT_SPECS,
+  params: PARAMETER_SPECS,
+}).replace(/</g, '\\u003c');
+
+function rpipStatusClass(status: string): string {
+  const s = status.toLowerCase();
+  if (s === 'final') return 'badge-final';
+  if (s === 'living' || s === 'review') return 'badge-living';
+  if (s === 'draft') return 'badge-draft';
+  return 'badge-stagnant';
+}
+
+function rpipNumberLink(sourceRpip: string | null): string | null {
+  if (!sourceRpip) return null;
+  const m = sourceRpip.match(/RPIP-(\d+)/i);
+  return m ? `https://rpips.rocketpool.net/RPIPs/RPIP-${m[1]}` : null;
+}
+---
+
+<BaseLayout>
+  <div class="shell">
+    <header class="topbar">
+      <div class="brand">
+        <img src="/favicon.svg" alt="" class="brand-mark" width="28" height="28" />
+        <div>
+          <div class="brand-name" data-i18n="siteName">{t.siteName}</div>
+          <div class="brand-sub" data-i18n="tagline">{t.tagline}</div>
+        </div>
+      </div>
+      <div class="topbar-actions">
+        <a href="/rss.xml" class="btn" target="_blank" rel="noreferrer" data-i18n="rssLabel">{t.rssLabel}</a>
+        <a href="/data/pdao.json" class="btn" target="_blank" rel="noreferrer">JSON</a>
+        <button id="lang-toggle" class="btn" type="button" aria-label="Toggle language">VI</button>
+        <button id="theme-toggle" class="btn btn-icon" type="button" aria-label="Toggle theme">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <section class="hero-grid">
+      <div class="tile">
+        <div class="hero-eyebrow">
+          <span class="hero-dot" aria-hidden="true"></span>
+          <span data-i18n="readOnlyBadge">{t.readOnlyBadge}</span>
+        </div>
+        <h1 class="hero-title" data-i18n="heroTitle">{t.heroTitle}</h1>
+        <p class="hero-desc" data-i18n="heroDesc">{t.heroDesc}</p>
+        <div class="hero-actions">
+          <button id="refresh-rpc-btn" class="btn btn-accent" type="button" data-i18n="refreshBtn">
+            {t.refreshBtn}
+          </button>
+          <button id="export-md-btn" class="btn btn-primary" type="button" data-i18n="exportMd">
+            {t.exportMd}
+          </button>
+          <button id="export-json-btn" class="btn" type="button" data-i18n="exportJson">
+            {t.exportJson}
+          </button>
+        </div>
+      </div>
+
+      <aside class="tile status-tile">
+        <div class="status-header">
+          <span id="source-pill" class="status-pill is-snapshot" data-i18n="sourceSnapshot">
+            {t.sourceSnapshot}
+          </span>
+          <span class="mono" style="font-size: 0.72rem; color: var(--ink-faint);" id="rpc-host">
+            {new URL(pdaoData.rpcUrl).hostname}
+          </span>
+        </div>
+        <div class="status-meta">
+          <div class="meta-row">
+            <span class="meta-label">RocketStorage</span>
+            <a
+              class="meta-val"
+              href={`https://etherscan.io/address/${pdaoData.rocketStorage}`}
+              target="_blank"
+              rel="noreferrer"
+            >
+              {`${pdaoData.rocketStorage.slice(0, 8)}...${pdaoData.rocketStorage.slice(-6)}`}
+            </a>
+          </div>
+          <div class="meta-row">
+            <span class="meta-label" data-i18n="kpiBlock">{t.kpiBlock}</span>
+            <a
+              id="meta-block"
+              class="meta-val"
+              href={`https://etherscan.io/block/${pdaoData.blockNumber}`}
+              target="_blank"
+              rel="noreferrer"
+            >
+              #{pdaoData.blockNumber.toLocaleString('en-US')}
+            </a>
+          </div>
+          <div class="meta-row">
+            <span class="meta-label">Snapshot UTC</span>
+            <span id="meta-time" class="meta-val">{pdaoData.blockTimestamp.slice(0, 16).replace('T', ' ')}</span>
+          </div>
+          <div class="meta-row">
+            <span class="meta-label">RPIPs HEAD</span>
+            <a
+              class="meta-val"
+              href={`https://github.com/rocket-pool/RPIPs/commit/${rpipsData.headSha}`}
+              target="_blank"
+              rel="noreferrer"
+            >
+              {rpipsData.headSha.slice(0, 7)}
+            </a>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <section class="kpi-grid" aria-label="Summary metrics">
+      <div class="kpi-tile">
+        <div class="kpi-label" data-i18n="kpiParams">{t.kpiParams}</div>
+        <div class="kpi-value">{PARAMETER_SPECS.length}</div>
+      </div>
+      <div class="kpi-tile">
+        <div class="kpi-label" data-i18n="kpiContracts">{t.kpiContracts}</div>
+        <div class="kpi-value">{CONTRACT_SPECS.length}</div>
+      </div>
+      <div class="kpi-tile">
+        <div class="kpi-label" data-i18n="kpiRpips">{t.kpiRpips}</div>
+        <div class="kpi-value">{rpipsData.totalCount}</div>
+      </div>
+      <div class="kpi-tile">
+        <div class="kpi-label" data-i18n="kpiOpenPrs">{t.kpiOpenPrs}</div>
+        <div class="kpi-value">{rpipsData.openPrs.length}</div>
+      </div>
+      <div class="kpi-tile">
+        <div class="kpi-label">Outside require()</div>
+        <div class="kpi-value accent" id="kpi-outside">{outsideCount}</div>
+      </div>
+      <div class="kpi-tile">
+        <div class="kpi-label" data-i18n="kpiDiffs">{t.kpiDiffs}</div>
+        <div class="kpi-value" id="kpi-diffs">0</div>
+      </div>
+    </section>
+
+    <div id="diff-banner" class="banner ok">
+      <span data-i18n="noDiffNote">{t.noDiffNote}</span>
+    </div>
+
+    <nav class="tabs" role="tablist" aria-label="Views">
+      <button class="tab-btn active" type="button" role="tab" data-tab="pdao" aria-selected="true" data-i18n="tabPdao">
+        {t.tabPdao} ({PARAMETER_SPECS.length})
+      </button>
+      <button class="tab-btn" type="button" role="tab" data-tab="rpips" aria-selected="false" data-i18n="tabRpips">
+        {t.tabRpips} ({rpipsData.totalCount})
+      </button>
+      <button class="tab-btn" type="button" role="tab" data-tab="timeline" aria-selected="false" data-i18n="tabTimeline">
+        {t.tabTimeline} ({rpipsData.transitions.length + rpipsData.openPrs.length})
+      </button>
+    </nav>
+
+    <div class="filter-bar">
+      <div class="search-wrap">
+        <input
+          id="filter-search"
+          class="search-input"
+          type="search"
+          placeholder={t.searchPlaceholder}
+          autocomplete="off"
+        />
+      </div>
+
+      <select id="filter-ns" class="select-input" aria-label="Contract filter">
+        <option value="all" data-i18n="allNamespaces">{t.allNamespaces}</option>
+        {CONTRACT_SPECS.map((c) => (
+          <option value={c.key}>{c.labelEn}</option>
+        ))}
+      </select>
+
+      <select id="filter-status" class="select-input" aria-label="Status filter" style="display:none;">
+        <option value="all" data-i18n="allStatuses">{t.allStatuses}</option>
+        {statusOptions.map((st) => (
+          <option value={st}>{st}</option>
+        ))}
+      </select>
+
+      <select id="filter-tag" class="select-input" aria-label="Stakeholder filter">
+        <option value="all" data-i18n="allStakeholders">{t.allStakeholders}</option>
+        {stakeholderOptions.map((tag) => (
+          <option value={tag}>{tag}</option>
+        ))}
+      </select>
+
+      <label id="sc-filter-wrap" class="toggle-chip">
+        <input type="checkbox" id="filter-sc" />
+        <span data-i18n="scOnlyLabel">{t.scOnlyLabel}</span>
+      </label>
+
+      <label id="raw-toggle-wrap" class="toggle-chip">
+        <input type="checkbox" id="toggle-raw" />
+        <span data-i18n="showRawLabel">{t.showRawLabel}</span>
+      </label>
+    </div>
+
+    <!-- pDAO Parameters Panel -->
+    <section id="panel-pdao" class="panel active" role="tabpanel">
+      <div class="table-card">
+        <div class="table-scroll">
+          <table>
+            <thead>
+              <tr>
+                <th data-i18n="colParam">{t.colParam}</th>
+                <th data-i18n="colValue">{t.colValue}</th>
+                <th data-i18n="colContract">{t.colContract}</th>
+                <th data-i18n="colGuardrail">{t.colGuardrail}</th>
+                <th data-i18n="colSource">{t.colSource}</th>
+              </tr>
+            </thead>
+            <tbody id="pdao-tbody">
+              {PARAMETER_SPECS.map((param) => {
+                const entry = pdaoValues[param.id];
+                const formatted = entry?.error
+                  ? `Error: ${entry.error}`
+                  : formatParamValue(entry?.raw ?? '', param.unit);
+                const gStatus = entry && !entry.error ? checkGuardrail(param.id, entry.raw) : 'unchecked';
+                const gRule = VERIFIED_GUARDRAILS[param.id];
+                const rpipLink = rpipNumberLink(param.sourceRpip);
+                const contractSpec = CONTRACT_SPECS.find((c) => c.key === param.contract);
+                return (
+                  <tr data-param-id={param.id} data-contract={param.contract} data-tags={param.tags.join(',')} data-sc={param.securityCouncilModifiable ? '1' : '0'}>
+                    <td>
+                      <div class="param-title">
+                        {param.labelEn}
+                        {param.securityCouncilModifiable && (
+                          <span class="badge badge-sc" style="margin-left:6px;" title={t.scTooltip}>SC*</span>
+                        )}
+                      </div>
+                      <div class="param-path">{param.settingPath}</div>
+                      <div class="tag-row">
+                        {param.tags.map((tag) => (
+                          <span class="badge badge-tag">{tag}</span>
+                        ))}
+                      </div>
+                    </td>
+                    <td>
+                      <div class="param-value" data-value-cell={param.id}>{formatted}</div>
+                      <div class="param-raw" data-raw-cell={param.id}>{entry?.raw ?? ''}</div>
+                      {gStatus === 'outside' && (
+                        <div style="margin-top:4px;">
+                          <span class="badge badge-warn" title={gRule?.noteEn ?? ''}>Outside require()</span>
+                        </div>
+                      )}
+                    </td>
+                    <td>
+                      <span class="mono" style="font-size:0.76rem; color: var(--ink-muted);">{contractSpec?.key}</span>
+                    </td>
+                    <td style="font-size:0.79rem; color: var(--ink-muted); max-width:220px;">
+                      {param.guardrail ?? '—'}
+                    </td>
+                    <td>
+                      {rpipLink ? (
+                        <a href={rpipLink} target="_blank" rel="noreferrer" class="mono" style="font-size:0.76rem;">
+                          {param.sourceRpip}
+                        </a>
+                      ) : (
+                        <span class="mono" style="font-size:0.76rem; color: var(--ink-faint);">—</span>
+                      )}
+                    </td>
+                  </tr>
+                );
+              })}
+            </tbody>
+          </table>
+        </div>
+        <div id="pdao-empty" class="empty-state" style="display:none;" data-i18n="emptyFilter">{t.emptyFilter}</div>
+      </div>
+
+      <div class="contracts-section">
+        <div class="section-head">
+          <h2 class="section-title" data-i18n="contractsTitle">{t.contractsTitle}</h2>
+          <p class="section-desc" data-i18n="contractsNote">{t.contractsNote}</p>
+        </div>
+        <div class="contracts-grid" id="contracts-grid">
+          {CONTRACT_SPECS.map((c) => (
+            <div class="contract-card">
+              <div class="contract-name">{c.labelEn}</div>
+              <div class="contract-id">{c.contractName}</div>
+              <a
+                class="contract-addr"
+                data-contract-link={c.key}
+                href={`https://etherscan.io/address/${pdaoContracts[c.key]}`}
+                target="_blank"
+                rel="noreferrer"
+              >
+                {pdaoContracts[c.key]}
+              </a>
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <!-- RPIP Index Panel -->
+    <section id="panel-rpips" class="panel" role="tabpanel">
+      <div class="table-card">
+        <div class="table-scroll">
+          <table>
+            <thead>
+              <tr>
+                <th data-i18n="colRpip">{t.colRpip}</th>
+                <th data-i18n="colTitle">{t.colTitle}</th>
+                <th data-i18n="colStatus">{t.colStatus}</th>
+                <th data-i18n="colType">{t.colType}</th>
+                <th data-i18n="colCreated">{t.colCreated}</th>
+              </tr>
+            </thead>
+            <tbody id="rpips-tbody">
+              {rpipsData.rpips.map((r) => (
+                <tr class="clickable" data-rpip-num={r.number} data-status={r.status} data-tags={r.tags.join(',')}>
+                  <td class="mono" style="white-space:nowrap; font-weight:500;">RPIP-{r.number}</td>
+                  <td>
+                    <div class="param-title">{r.title}</div>
+                    <div class="tag-row">
+                      {r.tags.map((tag) => (
+                        <span class="badge badge-tag">{tag}</span>
+                      ))}
+                    </div>
+                  </td>
+                  <td>
+                    <span class={`badge ${rpipStatusClass(r.status)}`}>{r.status}</span>
+                  </td>
+                  <td style="font-size:0.8rem; color: var(--ink-muted); white-space:nowrap;">
+                    {r.type}{r.category ? ` · ${r.category}` : ''}
+                  </td>
+                  <td class="mono" style="font-size:0.78rem; color: var(--ink-muted); white-space:nowrap;">
+                    {r.created ?? '—'}
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <div id="rpips-empty" class="empty-state" style="display:none;" data-i18n="emptyFilter">{t.emptyFilter}</div>
+      </div>
+    </section>
+
+    <!-- Timeline & Open PRs Panel -->
+    <section id="panel-timeline" class="panel" role="tabpanel">
+      <div class="split-grid">
+        <div class="tile">
+          <div class="section-head">
+            <h2 class="section-title" data-i18n="transitionsTitle">{t.transitionsTitle}</h2>
+            <p class="section-desc" data-i18n="transitionsDesc">{t.transitionsDesc}</p>
+          </div>
+          <div class="event-list" id="transitions-list">
+            {rpipsData.transitions.map((tr) => (
+              <div class="event-item" data-tr-rpip={tr.rpip}>
+                <div class="event-top">
+                  <div style="display:flex; align-items:center; gap:6px; flex-wrap:wrap;">
+                    <span class="mono" style="font-size:0.78rem; font-weight:600;">RPIP-{tr.rpip}</span>
+                    {tr.fromStatus && <span class={`badge ${rpipStatusClass(tr.fromStatus)}`}>{tr.fromStatus}</span>}
+                    {tr.fromStatus && <span style="color:var(--ink-faint); font-size:0.78rem;">→</span>}
+                    <span class={`badge ${rpipStatusClass(tr.toStatus)}`}>{tr.toStatus}</span>
+                  </div>
+                  <span class="event-date">{tr.date.slice(0, 10)}</span>
+                </div>
+                <div class="event-title">{tr.title}</div>
+                <div class="event-meta">
+                  <a href={tr.commitUrl} target="_blank" rel="noreferrer">{tr.commitSha}</a>
+                  {' · '}
+                  {tr.message}
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+
+        <div class="tile">
+          <div class="section-head">
+            <h2 class="section-title" data-i18n="openPrsTitle">{t.openPrsTitle}</h2>
+            <p class="section-desc" data-i18n="openPrsDesc">{t.openPrsDesc}</p>
+          </div>
+          <div class="event-list" id="prs-list">
+            {rpipsData.openPrs.map((pr) => (
+              <div class="event-item" data-pr-tags={pr.tags.join(',')}>
+                <div class="event-top">
+                  <a href={pr.url} target="_blank" rel="noreferrer" class="mono" style="font-size:0.78rem; font-weight:600;">
+                    PR #{pr.number}
+                  </a>
+                  <span class="event-date">{pr.updatedAt.slice(0, 10)}</span>
+                </div>
+                <div class="event-title">{pr.title}</div>
+                <div class="event-meta">@{pr.author}{pr.draft ? ' · Draft' : ''}</div>
+                <div class="tag-row">
+                  {pr.tags.map((tag) => (
+                    <span class="badge badge-tag">{tag}</span>
+                  ))}
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="footer-links">
+        <a href="https://github.com/vantuann205/rp-rpip-watch" target="_blank" rel="noreferrer">GitHub Source</a>
+        <a href="https://rpips.rocketpool.net/" target="_blank" rel="noreferrer">Official RPIPs</a>
+        <a href="https://github.com/rocket-pool/RPIPs/pull/393" target="_blank" rel="noreferrer">PR #393 Reference</a>
+        <a href="https://dao.rocketpool.net/" target="_blank" rel="noreferrer">Rocket Pool Forum</a>
+        <a href="/rss.xml" target="_blank" rel="noreferrer">RSS Feed</a>
+        <a href="/data/rpips.json" target="_blank" rel="noreferrer">rpips.json</a>
+        <a href="/data/pdao.json" target="_blank" rel="noreferrer">pdao.json</a>
+      </div>
+      <div data-i18n="footerNotice">{t.footerNotice}</div>
+    </footer>
+  </div>
+
+  <!-- Detail Drawer -->
+  <div id="detail-backdrop" class="drawer-backdrop" role="dialog" aria-modal="true" aria-labelledby="drawer-title">
+    <div class="drawer">
+      <div class="drawer-head">
+        <div>
+          <div id="drawer-eyebrow" class="mono" style="font-size:0.76rem; color:var(--ink-muted);"></div>
+          <h2 id="drawer-title" class="drawer-title"></h2>
+        </div>
+        <button id="drawer-close" class="btn" type="button" data-i18n="detailClose">{t.detailClose}</button>
+      </div>
+      <div id="drawer-badges" style="display:flex; flex-wrap:wrap; gap:6px; margin-bottom:10px;"></div>
+      <div class="drawer-section">
+        <div class="drawer-label" data-i18n="detailAbstract">{t.detailAbstract}</div>
+        <p id="drawer-abstract" style="margin:0;"></p>
+      </div>
+      <div class="drawer-section">
+        <div class="drawer-label" data-i18n="detailAuthors">{t.detailAuthors}</div>
+        <div id="drawer-authors" style="color:var(--ink-muted);"></div>
+      </div>
+      <div id="drawer-requires-wrap" class="drawer-section" style="display:none;">
+        <div class="drawer-label" data-i18n="detailRequires">{t.detailRequires}</div>
+        <div id="drawer-requires" class="mono" style="font-size:0.8rem;"></div>
+      </div>
+      <div class="drawer-section">
+        <div class="drawer-label" data-i18n="detailLinks">{t.detailLinks}</div>
+        <div id="drawer-links" class="drawer-links"></div>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script is:inline type="application/json" id="boot-data" set:html={bootPayload}></script>
+  <script src="../scripts/app.ts"></script>
+</BaseLayout>
