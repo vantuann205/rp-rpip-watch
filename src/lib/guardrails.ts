@@ -138,6 +138,11 @@ export const VERIFIED_GUARDRAILS: Record<string, GuardrailRule> = {
     noteEn: 'update require(): >= 12 hours',
     noteVi: 'require() khi cập nhật: >= 12 giờ',
   },
+  'auction.lot.duration': {
+    min: 7200n,
+    noteEn: 'update require(): >= 7,200 blocks (~1 day; stored in blocks per Solidity)',
+    noteVi: 'require() khi cập nhật: >= 7.200 block (~1 ngày; contract lưu theo block)',
+  },
 };
 
 export type GuardrailStatus = 'ok' | 'outside' | 'unchecked';

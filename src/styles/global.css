@@ -292,9 +292,9 @@ pre,
 
 .status-header {
   display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 8px;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
 }
 
 .status-pill {
@@ -308,6 +308,14 @@ pre,
   border-radius: 999px;
   background: var(--green-bg);
   color: var(--green-ink);
+  white-space: nowrap;
+}
+
+#rpc-host {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 100%;
 }
 
 .status-pill.is-snapshot {

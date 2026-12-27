@@ -17,4 +17,6 @@ test('checkGuardrail leaves booleans and unverified rules unchecked', () => {
   assert.equal(checkGuardrail('deposit.enabled', 'true'), 'unchecked');
   assert.equal(checkGuardrail('nonexistent.param', '100'), 'unchecked');
   assert.equal(checkGuardrail('security.upgrade.delay', String(7 * 86400)), 'ok');
+  assert.equal(checkGuardrail('auction.lot.duration', '40320'), 'ok');
+  assert.equal(checkGuardrail('auction.lot.duration', '7199'), 'outside');
 });

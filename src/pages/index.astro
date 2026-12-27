@@ -91,7 +91,7 @@ function rpipNumberLink(sourceRpip: string | null): string | null {
           <span id="source-pill" class="status-pill is-snapshot" data-i18n="sourceSnapshot">
             {t.sourceSnapshot}
           </span>
-          <span class="mono" style="font-size: 0.72rem; color: var(--ink-faint);" id="rpc-host">
+          <span class="mono" translate="no" style="font-size: 0.72rem; color: var(--ink-faint);" id="rpc-host">
             {new URL(pdaoData.rpcUrl).hostname}
           </span>
         </div>
@@ -156,7 +156,7 @@ function rpipNumberLink(sourceRpip: string | null): string | null {
         <div class="kpi-value">{rpipsData.openPrs.length}</div>
       </div>
       <div class="kpi-tile">
-        <div class="kpi-label">Outside require()</div>
+        <div class="kpi-label" data-i18n="kpiOutside">{t.kpiOutside}</div>
         <div class="kpi-value accent" id="kpi-outside">{outsideCount}</div>
       </div>
       <div class="kpi-tile">
@@ -254,27 +254,27 @@ function rpipNumberLink(sourceRpip: string | null): string | null {
                       <div class="param-title">
                         {param.labelEn}
                         {param.securityCouncilModifiable && (
-                          <span class="badge badge-sc" style="margin-left:6px;" title={t.scTooltip}>SC*</span>
+                          <span class="badge badge-sc" translate="no" style="margin-left:6px;" title={t.scTooltip}>SC*</span>
                         )}
                       </div>
-                      <div class="param-path">{param.settingPath}</div>
-                      <div class="tag-row">
+                      <div class="param-path" translate="no">{param.settingPath}</div>
+                      <div class="tag-row" translate="no">
                         {param.tags.map((tag) => (
-                          <span class="badge badge-tag">{tag}</span>
+                          <span class="badge badge-tag" translate="no">{tag}</span>
                         ))}
                       </div>
                     </td>
                     <td>
-                      <div class="param-value" data-value-cell={param.id}>{formatted}</div>
-                      <div class="param-raw" data-raw-cell={param.id}>{entry?.raw ?? ''}</div>
+                      <div class="param-value" translate="no" data-value-cell={param.id}>{formatted}</div>
+                      <div class="param-raw" translate="no" data-raw-cell={param.id}>{entry?.raw ?? ''}</div>
                       {gStatus === 'outside' && (
                         <div style="margin-top:4px;">
-                          <span class="badge badge-warn" title={gRule?.noteEn ?? ''}>Outside require()</span>
+                          <span class="badge badge-warn" title={gRule?.noteEn ?? ''}>{t.kpiOutside}</span>
                         </div>
                       )}
                     </td>
                     <td>
-                      <span class="mono" style="font-size:0.76rem; color: var(--ink-muted);">{contractSpec?.key}</span>
+                      <span class="mono" translate="no" style="font-size:0.76rem; color: var(--ink-muted);">{contractSpec?.key}</span>
                     </td>
                     <td style="font-size:0.79rem; color: var(--ink-muted); max-width:220px;">
                       {param.guardrail ?? '—'}
@@ -306,9 +306,10 @@ function rpipNumberLink(sourceRpip: string | null): string | null {
           {CONTRACT_SPECS.map((c) => (
             <div class="contract-card">
               <div class="contract-name">{c.labelEn}</div>
-              <div class="contract-id">{c.contractName}</div>
+              <div class="contract-id" translate="no">{c.contractName}</div>
               <a
                 class="contract-addr"
+                translate="no"
                 data-contract-link={c.key}
                 href={`https://etherscan.io/address/${pdaoContracts[c.key]}`}
                 target="_blank"
@@ -339,17 +340,17 @@ function rpipNumberLink(sourceRpip: string | null): string | null {
             <tbody id="rpips-tbody">
               {rpipsData.rpips.map((r) => (
                 <tr class="clickable" data-rpip-num={r.number} data-status={r.status} data-tags={r.tags.join(',')}>
-                  <td class="mono" style="white-space:nowrap; font-weight:500;">RPIP-{r.number}</td>
+                  <td class="mono" translate="no" style="white-space:nowrap; font-weight:500;">RPIP-{r.number}</td>
                   <td>
                     <div class="param-title">{r.title}</div>
-                    <div class="tag-row">
+                    <div class="tag-row" translate="no">
                       {r.tags.map((tag) => (
-                        <span class="badge badge-tag">{tag}</span>
+                        <span class="badge badge-tag" translate="no">{tag}</span>
                       ))}
                     </div>
                   </td>
                   <td>
-                    <span class={`badge ${rpipStatusClass(r.status)}`}>{r.status}</span>
+                    <span class={`badge ${rpipStatusClass(r.status)}`} translate="no">{r.status}</span>
                   </td>
                   <td style="font-size:0.8rem; color: var(--ink-muted); white-space:nowrap;">
                     {r.type}{r.category ? ` · ${r.category}` : ''}
@@ -427,13 +428,13 @@ function rpipNumberLink(sourceRpip: string | null): string | null {
 
     <footer class="footer">
       <div class="footer-links">
-        <a href="https://github.com/vantuann205/rp-rpip-watch" target="_blank" rel="noreferrer">GitHub Source</a>
-        <a href="https://rpips.rocketpool.net/" target="_blank" rel="noreferrer">Official RPIPs</a>
-        <a href="https://github.com/rocket-pool/RPIPs/pull/393" target="_blank" rel="noreferrer">PR #393 Reference</a>
-        <a href="https://dao.rocketpool.net/" target="_blank" rel="noreferrer">Rocket Pool Forum</a>
-        <a href="/rss.xml" target="_blank" rel="noreferrer">RSS Feed</a>
-        <a href="/data/rpips.json" target="_blank" rel="noreferrer">rpips.json</a>
-        <a href="/data/pdao.json" target="_blank" rel="noreferrer">pdao.json</a>
+        <a href="https://github.com/vantuann205/rp-rpip-watch" target="_blank" rel="noreferrer" data-i18n="footerSource">{t.footerSource}</a>
+        <a href="https://rpips.rocketpool.net/" target="_blank" rel="noreferrer" data-i18n="footerOfficialRpips">{t.footerOfficialRpips}</a>
+        <a href="https://github.com/rocket-pool/RPIPs/pull/393" target="_blank" rel="noreferrer" data-i18n="footerPr393">{t.footerPr393}</a>
+        <a href="https://dao.rocketpool.net/" target="_blank" rel="noreferrer" data-i18n="footerForum">{t.footerForum}</a>
+        <a href="/rss.xml" target="_blank" rel="noreferrer" translate="no">RSS Feed</a>
+        <a href="/data/rpips.json" target="_blank" rel="noreferrer" translate="no">rpips.json</a>
+        <a href="/data/pdao.json" target="_blank" rel="noreferrer" translate="no">pdao.json</a>
       </div>
       <div data-i18n="footerNotice">{t.footerNotice}</div>
     </footer>

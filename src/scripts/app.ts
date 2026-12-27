@@ -124,11 +124,18 @@ function applyLanguage(): void {
       if (spec.securityCouncilModifiable) {
         const sc = document.createElement('span');
         sc.className = 'badge badge-sc';
+        sc.setAttribute('translate', 'no');
         sc.style.marginLeft = '6px';
         sc.title = t('scTooltip');
         sc.textContent = 'SC*';
         titleEl.append(sc);
       }
+    }
+    const warnEl = row.querySelector<HTMLElement>('.badge-warn');
+    if (warnEl) {
+      const rule = VERIFIED_GUARDRAILS[spec.id];
+      warnEl.title = state.lang === 'vi' ? rule?.noteVi ?? '' : rule?.noteEn ?? '';
+      warnEl.textContent = t('kpiOutside');
     }
   });
   document.querySelectorAll<HTMLElement>('#contracts-grid .contract-card').forEach((card, idx) => {
