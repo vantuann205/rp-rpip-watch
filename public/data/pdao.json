@@ -1,0 +1,363 @@
+{
+  "generatedAt": "2026-12-27T15:15:25.018Z",
+  "chainId": 1,
+  "rpcUrl": "https://ethereum-rpc.publicnode.com",
+  "blockNumber": 26722492,
+  "blockTimestamp": "2026-12-27T15:14:59.000Z",
+  "rocketStorage": "0x1d8f8f00cfa6758d7bE78336684788Fb0ee0Fa46",
+  "contracts": {
+    "network": "0x67fd03a5095197d1ad1f932bc55e022c420b1153",
+    "megapool": "0x40628faac22383327b9f7bbc86cd1857050a2dce",
+    "deposit": "0x227be8dd01df8ad9bed0178e4f8cec2996c5c365",
+    "node": "0xb02b883303e658ddcd58d3871dc4ca0c91f0fc9d",
+    "minipool": "0xaef94c3650aa13d7a2456477fc374a16b94b9152",
+    "proposals": "0xf6ad771dfb1cd10c66f688e251b5e5c21cbfdf81",
+    "security": "0xc9d771aaf504f33bb3c8a7e67ea9f1881f837cff",
+    "rewards": "0x8857610ba0a7cafd4dbe1120bff03e9c74fc4124",
+    "inflation": "0x1d4aaeae7c8b75a8e5ab589a84516853dbddd735",
+    "auction": "0x364f989a3c9a1f66cb51b9043680974ea08c0d18"
+  },
+  "values": {
+    "auction.lot.create.enabled": {
+      "id": "auction.lot.create.enabled",
+      "raw": "false"
+    },
+    "auction.lot.bidding.enabled": {
+      "id": "auction.lot.bidding.enabled",
+      "raw": "true"
+    },
+    "auction.lot.value.minimum": {
+      "id": "auction.lot.value.minimum",
+      "raw": "1000000000000000000"
+    },
+    "auction.lot.value.maximum": {
+      "id": "auction.lot.value.maximum",
+      "raw": "10000000000000000000"
+    },
+    "auction.lot.duration": {
+      "id": "auction.lot.duration",
+      "raw": "40320"
+    },
+    "auction.price.start": {
+      "id": "auction.price.start",
+      "raw": "1000000000000000000"
+    },
+    "auction.price.reserve": {
+      "id": "auction.price.reserve",
+      "raw": "500000000000000000"
+    },
+    "deposit.enabled": {
+      "id": "deposit.enabled",
+      "raw": "true"
+    },
+    "deposit.assign.enabled": {
+      "id": "deposit.assign.enabled",
+      "raw": "true"
+    },
+    "deposit.minimum": {
+      "id": "deposit.minimum",
+      "raw": "10000000000000000"
+    },
+    "deposit.pool.maximum": {
+      "id": "deposit.pool.maximum",
+      "raw": "6000000000000000000000000"
+    },
+    "deposit.assign.maximum": {
+      "id": "deposit.assign.maximum",
+      "raw": "90"
+    },
+    "deposit.assign.socialised.maximum": {
+      "id": "deposit.assign.socialised.maximum",
+      "raw": "0"
+    },
+    "deposit.fee": {
+      "id": "deposit.fee",
+      "raw": "500000000000000"
+    },
+    "express.queue.rate": {
+      "id": "express.queue.rate",
+      "raw": "4"
+    },
+    "express.queue.tickets.base.provision": {
+      "id": "express.queue.tickets.base.provision",
+      "raw": "0"
+    },
+    "rpl.inflation.interval.rate": {
+      "id": "rpl.inflation.interval.rate",
+      "raw": "1000133680617113500"
+    },
+    "rpl.inflation.interval.start": {
+      "id": "rpl.inflation.interval.start",
+      "raw": "1633066914"
+    },
+    "megapool.time.before.dissolve": {
+      "id": "megapool.time.before.dissolve",
+      "raw": "31536000"
+    },
+    "megapool.dissolve.penalty": {
+      "id": "megapool.dissolve.penalty",
+      "raw": "50000000000000000"
+    },
+    "maximum.megapool.eth.penalty": {
+      "id": "maximum.megapool.eth.penalty",
+      "raw": "612000000000000000000"
+    },
+    "notify.threshold": {
+      "id": "notify.threshold",
+      "raw": "112"
+    },
+    "late.notify.fine": {
+      "id": "late.notify.fine",
+      "raw": "50000000000000000"
+    },
+    "user.distribute.delay": {
+      "id": "user.distribute.delay",
+      "raw": "1575"
+    },
+    "user.distribute.delay.shortfall": {
+      "id": "user.distribute.delay.shortfall",
+      "raw": "6750"
+    },
+    "megapool.penalty.threshold": {
+      "id": "megapool.penalty.threshold",
+      "raw": "510000000000000000"
+    },
+    "minipool.submit.withdrawable.enabled": {
+      "id": "minipool.submit.withdrawable.enabled",
+      "raw": "false"
+    },
+    "minipool.bond.reduction.enabled": {
+      "id": "minipool.bond.reduction.enabled",
+      "raw": "true"
+    },
+    "minipool.launch.timeout": {
+      "id": "minipool.launch.timeout",
+      "raw": "1209600"
+    },
+    "minipool.maximum.count": {
+      "id": "minipool.maximum.count",
+      "raw": "10000000"
+    },
+    "minipool.user.distribute.window.length": {
+      "id": "minipool.user.distribute.window.length",
+      "raw": "172800"
+    },
+    "minipool.maximum.penalty.count": {
+      "id": "minipool.maximum.penalty.count",
+      "raw": "2500"
+    },
+    "network.node.commission.share": {
+      "id": "network.node.commission.share",
+      "raw": "50000000000000000"
+    },
+    "network.voter.share": {
+      "id": "network.voter.share",
+      "raw": "90000000000000000"
+    },
+    "network.pdao.share": {
+      "id": "network.pdao.share",
+      "raw": "0"
+    },
+    "network.node.commission.share.security.council.adder": {
+      "id": "network.node.commission.share.security.council.adder",
+      "raw": "0"
+    },
+    "network.max.node.commission.share.council.adder": {
+      "id": "network.max.node.commission.share.council.adder",
+      "raw": "10000000000000000"
+    },
+    "network.reth.commission.effective": {
+      "id": "network.reth.commission.effective",
+      "raw": "140000000000000000"
+    },
+    "network.node.share.effective": {
+      "id": "network.node.share.effective",
+      "raw": "50000000000000000"
+    },
+    "network.voter.share.effective": {
+      "id": "network.voter.share.effective",
+      "raw": "90000000000000000"
+    },
+    "network.max.reth.balance.delta": {
+      "id": "network.max.reth.balance.delta",
+      "raw": "20000000000000000"
+    },
+    "network.consensus.threshold": {
+      "id": "network.consensus.threshold",
+      "raw": "510000000000000000"
+    },
+    "network.reth.collateral.target": {
+      "id": "network.reth.collateral.target",
+      "raw": "10000000000000000"
+    },
+    "network.submit.balances.enabled": {
+      "id": "network.submit.balances.enabled",
+      "raw": "true"
+    },
+    "network.submit.balances.frequency": {
+      "id": "network.submit.balances.frequency",
+      "raw": "86400"
+    },
+    "network.submit.prices.enabled": {
+      "id": "network.submit.prices.enabled",
+      "raw": "true"
+    },
+    "network.submit.prices.frequency": {
+      "id": "network.submit.prices.frequency",
+      "raw": "86400"
+    },
+    "network.submit.rewards.enabled": {
+      "id": "network.submit.rewards.enabled",
+      "raw": "true"
+    },
+    "network.node.fee.minimum": {
+      "id": "network.node.fee.minimum",
+      "raw": "50000000000000000"
+    },
+    "network.node.fee.target": {
+      "id": "network.node.fee.target",
+      "raw": "50000000000000000"
+    },
+    "network.node.fee.maximum": {
+      "id": "network.node.fee.maximum",
+      "raw": "50000000000000000"
+    },
+    "network.penalty.threshold": {
+      "id": "network.penalty.threshold",
+      "raw": "510000000000000000"
+    },
+    "network.penalty.per.rate": {
+      "id": "network.penalty.per.rate",
+      "raw": "100000000000000000"
+    },
+    "network.allow.listed.controllers": {
+      "id": "network.allow.listed.controllers",
+      "raw": "[]"
+    },
+    "node.registration.enabled": {
+      "id": "node.registration.enabled",
+      "raw": "true"
+    },
+    "node.smoothing.pool.registration.enabled": {
+      "id": "node.smoothing.pool.registration.enabled",
+      "raw": "true"
+    },
+    "node.deposit.enabled": {
+      "id": "node.deposit.enabled",
+      "raw": "true"
+    },
+    "node.vacant.minipools.enabled": {
+      "id": "node.vacant.minipools.enabled",
+      "raw": "false"
+    },
+    "node.voting.power.stake.maximum": {
+      "id": "node.voting.power.stake.maximum",
+      "raw": "1500000000000000000"
+    },
+    "reduced.bond": {
+      "id": "reduced.bond",
+      "raw": "4000000000000000000"
+    },
+    "node.unstaking.period": {
+      "id": "node.unstaking.period",
+      "raw": "2419200"
+    },
+    "node.withdrawal.cooldown": {
+      "id": "node.withdrawal.cooldown",
+      "raw": "0"
+    },
+    "node.minimum.legacy.staked.rpl": {
+      "id": "node.minimum.legacy.staked.rpl",
+      "raw": "150000000000000000"
+    },
+    "proposal.vote.delay.time": {
+      "id": "proposal.vote.delay.time",
+      "raw": "604800"
+    },
+    "proposal.vote.phase1.time": {
+      "id": "proposal.vote.phase1.time",
+      "raw": "604800"
+    },
+    "proposal.vote.phase2.time": {
+      "id": "proposal.vote.phase2.time",
+      "raw": "604800"
+    },
+    "proposal.execute.time": {
+      "id": "proposal.execute.time",
+      "raw": "2419200"
+    },
+    "proposal.bond": {
+      "id": "proposal.bond",
+      "raw": "100000000000000000000"
+    },
+    "proposal.challenge.bond": {
+      "id": "proposal.challenge.bond",
+      "raw": "10000000000000000000"
+    },
+    "proposal.challenge.period": {
+      "id": "proposal.challenge.period",
+      "raw": "1800"
+    },
+    "proposal.quorum": {
+      "id": "proposal.quorum",
+      "raw": "150000000000000000"
+    },
+    "proposal.veto.quorum": {
+      "id": "proposal.veto.quorum",
+      "raw": "200000000000000000"
+    },
+    "proposal.max.block.age": {
+      "id": "proposal.max.block.age",
+      "raw": "1024"
+    },
+    "rewards.claims.node": {
+      "id": "rewards.claims.node",
+      "raw": "500000000000000000"
+    },
+    "rewards.claims.pdao": {
+      "id": "rewards.claims.pdao",
+      "raw": "475000000000000000"
+    },
+    "rewards.claims.odao": {
+      "id": "rewards.claims.odao",
+      "raw": "25000000000000000"
+    },
+    "rpl.rewards.claim.period.time": {
+      "id": "rpl.rewards.claim.period.time",
+      "raw": "2419200"
+    },
+    "rewards.claims.periods": {
+      "id": "rewards.claims.periods",
+      "raw": "28"
+    },
+    "security.members.quorum": {
+      "id": "security.members.quorum",
+      "raw": "510000000000000000"
+    },
+    "security.members.leave.time": {
+      "id": "security.members.leave.time",
+      "raw": "2419200"
+    },
+    "security.proposal.vote.time": {
+      "id": "security.proposal.vote.time",
+      "raw": "1209600"
+    },
+    "security.proposal.execute.time": {
+      "id": "security.proposal.execute.time",
+      "raw": "2419200"
+    },
+    "security.proposal.action.time": {
+      "id": "security.proposal.action.time",
+      "raw": "2419200"
+    },
+    "security.upgradeveto.quorum": {
+      "id": "security.upgradeveto.quorum",
+      "raw": "330000000000000000"
+    },
+    "security.upgrade.delay": {
+      "id": "security.upgrade.delay",
+      "raw": "604800"
+    }
+  },
+  "history": []
+}

@@ -1,0 +1,2554 @@
+{
+  "generatedAt": "2026-12-27T15:15:23.866Z",
+  "repo": "rocket-pool/RPIPs",
+  "headSha": "b78a342361747d679b5847ccd737bde3d49bf089",
+  "headDate": "2026-12-15T11:06:48+10:00",
+  "totalCount": 89,
+  "rpips": [
+    {
+      "number": 89,
+      "filename": "RPIP-89.md",
+      "title": "Powers and Authorities in Rocket Pool",
+      "description": "This RPIP aims to provide a comprehensive overview of governance powers and authorities in the Rocket Pool ecosystem.",
+      "author": "Maverick (@maverickrp), Valdorff (@valdorff), LongForWisdom (@LongForWisdom), Payton Rose (@prose11), Patrick_J (@patrick-j-govalpha)",
+      "status": "Final",
+      "type": "Informational",
+      "category": null,
+      "created": "2023-11-07",
+      "requires": [],
+      "discussionsTo": "https://dao.rocketpool.net/t/rocket-pool-powers-and-authorities/2176",
+      "voteTo": null,
+      "voteDate": null,
+      "voteResult": null,
+      "abstract": "This RPIP serves as a guide to understanding the governance processes of the Rocket Pool protocol. It provides an overview of the powers and authorities held by various governance actors, including the oDAO, pDAO, established committees, and other relevant roles.",
+      "tags": [
+        "pDAO",
+        "oDAO"
+      ],
+      "url": "https://rpips.rocketpool.net/RPIPs/RPIP-89",
+      "githubUrl": "https://github.com/rocket-pool/RPIPs/blob/main/RPIPs/RPIP-89.md"
+    },
+    {
+      "number": 88,
+      "filename": "RPIP-88.md",
+      "title": "Protocol Development",
+      "description": "Determines the process around core protocol development and funding",
+      "author": "Darren Langley (@langers)",
+      "status": "Final",
+      "type": "Meta",
+      "category": null,
+      "created": "2026-09-03",
+      "requires": [
+        "RPIP-10",
+        "RPIP-37",
+        "RPIP-81"
+      ],
+      "discussionsTo": "https://dao.rocketpool.net/t/dev-team-funding/2038",
+      "voteTo": "https://rocketdash.net/vote/0x1fad33d73483a42e31dc2e8d7ef9c7f53186a8eddf6cfdd2bdc4dbc5a42f1295",
+      "voteDate": "2026-11-26",
+      "voteResult": "Passed",
+      "abstract": "To ensure the long-term sustainability and continued innovation of the Rocket Pool protocol, this document lays out the high-level roles, responsibilities, processes, and funding for core protocol development. This RPIP supersedes RPIP-37.",
+      "tags": [
+        "pDAO"
+      ],
+      "url": "https://rpips.rocketpool.net/RPIPs/RPIP-88",
+      "githubUrl": "https://github.com/rocket-pool/RPIPs/blob/main/RPIPs/RPIP-88.md"
+    },
+    {
+      "number": 87,
+      "filename": "RPIP-87.md",
+      "title": "pDAO Parameter Guardrail Revisions",
+      "description": "Adjust multiple pDAO protocol parameters to remove unnecessary restrictions and improve protocol security.",
+      "author": "knoshua (@knoshua)",
+      "status": "Review",
+      "type": "Protocol",
+      "category": null,
+      "created": "2026-07-15",
+      "requires": [],
+      "discussionsTo": "https://dao.rocketpool.net/t/rpip-pdao-parameter-guardrail-revisions/4010",
+      "voteTo": null,
+      "voteDate": null,
+      "voteResult": null,
+      "abstract": "This RPIP updates the guardrails for several pDAO parameters to reduce systemic risk and increase flexibility for future governance decisions. It introduces a fixed upper bound on RPL inflation of at most 25% annual inflation, widens the allowed ranges for proposal, veto, and upgrade-veto quorums, removes unnecessary…",
+      "tags": [
+        "RPL",
+        "pDAO",
+        "Smartnode",
+        "Security"
+      ],
+      "url": "https://rpips.rocketpool.net/RPIPs/RPIP-87",
+      "githubUrl": "https://github.com/rocket-pool/RPIPs/blob/main/RPIPs/RPIP-87.md"
+    },
+    {
+      "number": 86,
+      "filename": "RPIP-86.md",
+      "title": "Saturn 2 Upgrade",
+      "description": "Provides an introduction and overview of the Saturn 2 upgrade, its likely contents, and its current status.",
+      "author": "knoshua (@knoshua)",
+      "status": "Living",
+      "type": "Informational",
+      "category": null,
+      "created": "2026-05-27",
+      "requires": [],
+      "discussionsTo": "https://dao.rocketpool.net/t/rpip-86-saturn-2-upgrade/4012",
+      "voteTo": null,
+      "voteDate": null,
+      "voteResult": null,
+      "abstract": "This informational RPIP provides an introduction and overview of the Saturn 2 package and its current status. Saturn 2 is the second major phase of the tokenomics-driven roadmap, originally outlined in RPIP-49, and follows the Saturn 1 upgrade. While Saturn 1 focused on deploying megapools, the first stage of Universa…",
+      "tags": [
+        "RPL",
+        "Smartnode",
+        "Megapool"
+      ],
+      "url": "https://rpips.rocketpool.net/RPIPs/RPIP-86",
+      "githubUrl": "https://github.com/rocket-pool/RPIPs/blob/main/RPIPs/RPIP-86.md"
+    },
+    {
+      "number": 85,
+      "filename": "RPIP-85.md",
+      "title": "On-Chain Signal Voting",
+      "description": "Add support for signaling votes to the on-chain pDAO voting system.",
+      "author": "knoshua (@knoshua)",
+      "status": "Stagnant",
+      "type": "Protocol",
+      "category": null,
+      "created": "2026-06-03",
+      "requires": [],
+      "discussionsTo": "https://dao.rocketpool.net/t/rpip-on-chain-signal-voting/3988",
+      "voteTo": null,
+      "voteDate": null,
+      "voteResult": null,
+      "abstract": "This proposal adds votes without an executable payload and with arbitrary vote choices to the existing on-chain governance system. This lays the foundation for future migration of pDAO signaling votes from Snapshot.",
+      "tags": [
+        "pDAO"
+      ],
+      "url": "https://rpips.rocketpool.net/RPIPs/RPIP-85",
+      "githubUrl": "https://github.com/rocket-pool/RPIPs/blob/main/RPIPs/RPIP-85.md"
+    },
+    {
+      "number": 84,
+      "filename": "RPIP-84.md",
+      "title": "pDAO Signaling Governance",
+      "description": "Establish a platform independent signaling process, adopt RocketDash, and provide an emergency method for changing signaling platforms.",
+      "author": "Dr Doofus (@DrDoofus-MD-PhD-DDS)",
+      "status": "Living",
+      "type": "Meta",
+      "category": null,
+      "created": "2026-07-18",
+      "requires": [
+        "RPIP-4",
+        "RPIP-33"
+      ],
+      "discussionsTo": "https://dao.rocketpool.net/t/pdao-signaling-governance-sentiment-poll/4004",
+      "voteTo": "https://vote.rocketpool.net/#/proposal/0xe856fea4f85ea5fb7488402b1073ff8cec9b9f6cec58e9173921cc5c42bbd3c3",
+      "voteDate": "2026-08-19",
+      "voteResult": "Passed",
+      "abstract": "This RPIP establishes a platform independent framework for pDAO signaling votes and designates RocketDash as the initial Recognized Signaling Platform. The Recognized Signaling Platform is the system designated to conduct pDAO votes that are not conducted on-chain. It also creates an on-chain Emergency Ballot System (…",
+      "tags": [
+        "pDAO",
+        "Security"
+      ],
+      "url": "https://rpips.rocketpool.net/RPIPs/RPIP-84",
+      "githubUrl": "https://github.com/rocket-pool/RPIPs/blob/main/RPIPs/RPIP-84.md"
+    },
+    {
+      "number": 83,
+      "filename": "RPIP-83.md",
+      "title": "Increase Megapool Bond Requirements",
+      "description": "Increase bond requirement for megapools and reroute rewards to top-up bond while below bond curve.",
+      "author": "knoshua (@knoshua)",
+      "status": "Stagnant",
+      "type": "Protocol",
+      "category": null,
+      "created": "2025-05-31",
+      "requires": [],
+      "discussionsTo": "https://dao.rocketpool.net/t/rpip-83-increasing-megapool-bond-requirement/3990",
+      "voteTo": null,
+      "voteDate": null,
+      "voteResult": null,
+      "abstract": "Increase per validator bond requirement for megapools to 6 ETH. Use megapool rewards to top-up bond until back on bond curve.",
+      "tags": [
+        "NO",
+        "Megapool"
+      ],
+      "url": "https://rpips.rocketpool.net/RPIPs/RPIP-83",
+      "githubUrl": "https://github.com/rocket-pool/RPIPs/blob/main/RPIPs/RPIP-83.md"
+    },
+    {
+      "number": 82,
+      "filename": "RPIP-82.md",
+      "title": "Enable pDAO Spending of ETH and ERC-20",
+      "description": "Introduce pDAO proposals for one-time and recurring ETH and ERC-20 payments.",
+      "author": "knoshua (@knoshua)",
+      "status": "Review",
+      "type": "Protocol",
+      "category": null,
+      "created": "2026-05-21",
+      "requires": [],
+      "discussionsTo": "https://dao.rocketpool.net/t/rpip-82-enable-pdao-spending-of-eth-and-erc-20/3948",
+      "voteTo": null,
+      "voteDate": null,
+      "voteResult": null,
+      "abstract": "RPIP-72 introduced pdaoshare, which lets the protocol direct part of ETH staking rewards from megapools to the pDAO. This proposal enables the pDAO to spend this ETH by voting on one-time spends and recurring payments in ETH. It also generalizes these mechanisms to payments for any ERC-20.",
+      "tags": [
+        "pDAO"
+      ],
+      "url": "https://rpips.rocketpool.net/RPIPs/RPIP-82",
+      "githubUrl": "https://github.com/rocket-pool/RPIPs/blob/main/RPIPs/RPIP-82.md"
+    },
+    {
+      "number": 81,
+      "filename": "RPIP-81.md",
+      "title": "Rebalance RPL Inflation for Protocol Funding",
+      "description": "Increase the pDAO and GMC share of RPL inflation to support protocol funding.",
+      "author": "Dr Doofus (@DrDoofus-MD-PhD-DDS)",
+      "status": "Final",
+      "type": "Protocol",
+      "category": "Core",
+      "created": "2026-05-21",
+      "requires": [
+        "RPIP-10",
+        "RPIP-25",
+        "RPIP-33",
+        "RPIP-46",
+        "RPIP-68",
+        "RPIP-69"
+      ],
+      "discussionsTo": "https://dao.rocketpool.net/t/rebalance-rpl-inflation-for-protocol-funding-sentiment-poll/3949",
+      "voteTo": null,
+      "voteDate": null,
+      "voteResult": null,
+      "abstract": "This RPIP proposes rebalancing RPL inflation allocation to increase protocol funding during and after the Saturn 2 transition. Before Saturn 2, the current RPL inflation allocation is: Node Operators 70%, pDAO 27.5%, oDAO 2.5%. This RPIP would reduce the Node Operator share and increase the pDAO share as follows: Node…",
+      "tags": [
+        "NO",
+        "RPL",
+        "pDAO",
+        "Megapool",
+        "oDAO"
+      ],
+      "url": "https://rpips.rocketpool.net/RPIPs/RPIP-81",
+      "githubUrl": "https://github.com/rocket-pool/RPIPs/blob/main/RPIPs/RPIP-81.md"
+    },
+    {
+      "number": 80,
+      "filename": "RPIP-80.md",
+      "title": "Exit Requests, Triggering Exits, and Minipool Penalties",
+      "description": "Specifies the underlying exit mechanism and minipool penalty system used by RPIP-71 and RPIP-73.",
+      "author": "knoshua (@knoshua)",
+      "status": "Review",
+      "type": "Protocol",
+      "category": "Core",
+      "created": "2026-05-07",
+      "requires": [],
+      "discussionsTo": "https://dao.rocketpool.net/t/rpip-exit-requests-triggering-exits-and-minipool-penalties/3945",
+      "voteTo": null,
+      "voteDate": null,
+      "voteResult": null,
+      "abstract": "This proposal introduces EL-triggered exits for minipools and extends their use for megapools. It also specifies a layered \"request then enforce\" exit flow and ensures that the total amount of ETH requested to exit is tracked. Lastly, it penalizes minipools whose delegate prevents protocol-triggered exits.",
+      "tags": [
+        "NO",
+        "pDAO",
+        "Megapool",
+        "oDAO"
+      ],
+      "url": "https://rpips.rocketpool.net/RPIPs/RPIP-80",
+      "githubUrl": "https://github.com/rocket-pool/RPIPs/blob/main/RPIPs/RPIP-80.md"
+    },
+    {
+      "number": 79,
+      "filename": "RPIP-79.md",
+      "title": "Faster Withdrawal Credentials Check",
+      "description": "Instead of requiring state proofs for every validator, use a fraud-proof system to protect against malicious withdrawal credentials.",
+      "author": "knoshua (@knoshua)",
+      "status": "Review",
+      "type": "Protocol",
+      "category": null,
+      "created": "2026-04-01",
+      "requires": [],
+      "discussionsTo": "https://dao.rocketpool.net/t/rpip-79-faster-withdrawal-credentials-check/3943",
+      "voteTo": null,
+      "voteDate": null,
+      "voteResult": null,
+      "abstract": "This RPIP proposes to extend the beacon state proof mechanism that protects megapool validator creation from withdrawal-credential front-running with a fraud-proof system using beacon state. This will reduce time in queue for new megapool validators; instead of requiring a proof for every new validator, the protocol w…",
+      "tags": [
+        "Megapool"
+      ],
+      "url": "https://rpips.rocketpool.net/RPIPs/RPIP-79",
+      "githubUrl": "https://github.com/rocket-pool/RPIPs/blob/main/RPIPs/RPIP-79.md"
+    },
+    {
+      "number": 78,
+      "filename": "RPIP-78.md",
+      "title": "Increase Deposit Pool Maximum",
+      "description": "Increase the Deposit Pool maximum to allow additional buffer ahead of Saturn 1 megapool launch.",
+      "author": "Dr Doofus (@DrDoofus-MD-PhD-DDS)",
+      "status": "Final",
+      "type": "Protocol",
+      "category": "Core",
+      "created": "2026-01-06",
+      "requires": [
+        "RPIP-33"
+      ],
+      "discussionsTo": "https://dao.rocketpool.net/t/increase-deposit-pool-max-sentiment-poll/3865",
+      "voteTo": null,
+      "voteDate": null,
+      "voteResult": null,
+      "abstract": "This RPIP proposes increasing the Deposit Pool maximum balance from 18,000 ETH to 6,000,000 ETH (nearly 20% of staked ETH at the time this was written) by updating the on-chain parameter: deposit.pool.maximum Note that the specific value is effectively uncapping the pool and is meant primarily for signaling.",
+      "tags": [
+        "rETH",
+        "pDAO",
+        "Megapool"
+      ],
+      "url": "https://rpips.rocketpool.net/RPIPs/RPIP-78",
+      "githubUrl": "https://github.com/rocket-pool/RPIPs/blob/main/RPIPs/RPIP-78.md"
+    },
+    {
+      "number": 77,
+      "filename": "RPIP-77.md",
+      "title": "Set Smart Node Default to Use Latest Delegate for Minipools",
+      "description": "Update Smart Node so by default minipools use the latest protocol-approved delegate and remove supported Smart Node configuration paths for setting older delegate implementations.",
+      "author": "Dr Doofus (@DrDoofus-MD-PhD-DDS)",
+      "status": "Final",
+      "type": "Protocol",
+      "category": "Core",
+      "created": "2026-01-05",
+      "requires": [],
+      "discussionsTo": "https://dao.rocketpool.net/t/require-minipools-to-use-latest-delegate/3844",
+      "voteTo": null,
+      "voteDate": null,
+      "voteResult": null,
+      "abstract": "This proposal specifies that a future Smart Node update will by default set minipools managed via Smart Node to use the latest delegate smart contract and remove supported Smart Node configuration options for setting older delegate implementations. The intent is to improve protocol-wide consistency among minipools, en…",
+      "tags": [
+        "pDAO"
+      ],
+      "url": "https://rpips.rocketpool.net/RPIPs/RPIP-77",
+      "githubUrl": "https://github.com/rocket-pool/RPIPs/blob/main/RPIPs/RPIP-77.md"
+    },
+    {
+      "number": 76,
+      "filename": "RPIP-76.md",
+      "title": "Updating of Grants Management Committee 3 – Membership Reduction",
+      "description": "This RPIP supersedes RPIP-40 to reduce the number of Grants and Bounties Management Committee (GMC) members from nine (9) to seven (7).",
+      "author": "ShfRyn (@ShfRyn), Calurduran (@dafuerstman), Valdorff (@Valdorff)",
+      "status": "Final",
+      "type": "Meta",
+      "category": null,
+      "created": "2025-10-21",
+      "requires": [
+        "RPIP-18",
+        "RPIP-26",
+        "RPIP-40"
+      ],
+      "discussionsTo": "https://dao.rocketpool.net/t/proposal-updating-gmc-from-9-to-7-members/3808",
+      "voteTo": "https://vote.rocketpool.net/#/proposal/0x8535e1f4ccb58083675bba273df31488f29389b0fe7e96b760b2b82e604f3974",
+      "voteDate": "2025-12-05",
+      "voteResult": "Passed",
+      "abstract": "RPIP-10 sets aside 30% of the pDAO budget for Grants and Bounties. The details of the mechanics of awarding grants and bounties were discussed in a forum post and in the Grants thread on the Discord Governance channel. Based on that previous work, we would like to suggest an outline for a Grants and Bounties Managemen…",
+      "tags": [
+        "pDAO"
+      ],
+      "url": "https://rpips.rocketpool.net/RPIPs/RPIP-76",
+      "githubUrl": "https://github.com/rocket-pool/RPIPs/blob/main/RPIPs/RPIP-76.md"
+    },
+    {
+      "number": 75,
+      "filename": "RPIP-75.md",
+      "title": "Change Express Ticket Allocation for Saturn 1",
+      "description": "Change express ticket allocation for a more balanced megapool migration given the current and expected post Saturn 1 modest rETH growth.",
+      "author": "Epineph, NeverAnIsland (@NeverAnIsland)",
+      "status": "Final",
+      "type": "Protocol",
+      "category": "Core",
+      "created": "2025-10-24",
+      "requires": [],
+      "discussionsTo": "https://dao.rocketpool.net/t/reduce-express-ticket-allocation/3749",
+      "voteTo": "https://vote.rocketpool.net/#/proposal/0x4b85eee832dcc7d7ae1ca8b1945ba3365810a8fe943c2fd72defe567a48c7f5c",
+      "voteDate": "2025-12-05",
+      "voteResult": "Passed",
+      "abstract": "The RPIP proposes to reduce expressqueueticketsbaseprovision to 0 and increase expressqueuerate parameter to 4. This will decrease the total number of express tickets offered to existing node operators and eliminate the base express tickets offered to nodes. At the same time, this will increase the proportion of new v…",
+      "tags": [
+        "rETH",
+        "Megapool"
+      ],
+      "url": "https://rpips.rocketpool.net/RPIPs/RPIP-75",
+      "githubUrl": "https://github.com/rocket-pool/RPIPs/blob/main/RPIPs/RPIP-75.md"
+    },
+    {
+      "number": 74,
+      "filename": "RPIP-74.md",
+      "title": "Minipool Queue Closure Pre-Saturn 1",
+      "description": "Close the minipool queue before Saturn 1 in order to direct more ETH deposits to megapools at launch.",
+      "author": "Dr Doofus (@DrDoofus-MD-PhD-DDS)",
+      "status": "Final",
+      "type": "Protocol",
+      "category": "Core",
+      "created": "2025-09-09",
+      "requires": [],
+      "discussionsTo": "https://dao.rocketpool.net/t/new-rpip-74-sentiment-poll-change-to-immediate-queue-closure/3812",
+      "voteTo": "https://vote.rocketpool.net/#/proposal/0x9d51f88c2820462691599abfb573417993c09d2cd5901fde7a8e3d68249ca7bc",
+      "voteDate": "2025-12-05",
+      "voteResult": "Passed",
+      "abstract": "This RPIP proposes closing the minipool queue ahead of the Saturn 1 upgrade to ensure protocol resources are directed toward megapools, avoid allowing uninformed node operators to create less desirable minipools too close to Saturn 1 launch, and improve the health of the rETH peg. The closure would occur by Dec 08, 20…",
+      "tags": [
+        "rETH",
+        "NO",
+        "Smartnode",
+        "Megapool"
+      ],
+      "url": "https://rpips.rocketpool.net/RPIPs/RPIP-74",
+      "githubUrl": "https://github.com/rocket-pool/RPIPs/blob/main/RPIPs/RPIP-74.md"
+    },
+    {
+      "number": 73,
+      "filename": "RPIP-73.md",
+      "title": "rETH Protection From Underperforming Nodes",
+      "description": "Force exit significantly underperforming validators to protect rETH from yield loss.",
+      "author": "knoshua (@knoshua)",
+      "status": "Review",
+      "type": "Protocol",
+      "category": "Core",
+      "created": "2025-07-30",
+      "requires": [
+        "RPIP-80"
+      ],
+      "discussionsTo": "https://dao.rocketpool.net/t/rpip-73-reth-protection-from-underperforming-nodes/3944",
+      "voteTo": null,
+      "voteDate": null,
+      "voteResult": null,
+      "abstract": "This proposal introduces a permissionless on-chain challenge mechanism to exit minipools and megapool validators that are significantly underperforming. Target timeliness flags approximate attestation performance.",
+      "tags": [
+        "rETH",
+        "pDAO",
+        "Megapool"
+      ],
+      "url": "https://rpips.rocketpool.net/RPIPs/RPIP-73",
+      "githubUrl": "https://github.com/rocket-pool/RPIPs/blob/main/RPIPs/RPIP-73.md"
+    },
+    {
+      "number": 72,
+      "filename": "RPIP-72.md",
+      "title": "Saturn Follow-up Vote No. 2",
+      "description": "Follow-up vote to tie up loose ends in the Saturn specification",
+      "author": "Valdorff (@Valdorff), ShfRyn (@ShfRyn)",
+      "status": "Final",
+      "type": "Protocol",
+      "category": "Core",
+      "created": "2025-05-05",
+      "requires": [
+        "RPIP-25",
+        "RPIP-42",
+        "RPIP-44",
+        "RPIP-46",
+        "RPIP-59"
+      ],
+      "discussionsTo": "https://dao.rocketpool.net/t/saturn-follow-up-votes-2/3657",
+      "voteTo": "https://vote.rocketpool.net/#/proposal/0x836e0fcb86b41ff45b075910eeeae53c14af80d3b2a91f89e13904407f871d8e",
+      "voteDate": "2025-06-23",
+      "voteResult": "Passed",
+      "abstract": "This RPIP supports a follow-up vote ratifying plans to tie up loose ends in the Saturn specification. It also provides a platform for community members to raise and discuss any as-yet-unnoticed problems in those plans.",
+      "tags": [
+        "NO",
+        "Megapool"
+      ],
+      "url": "https://rpips.rocketpool.net/RPIPs/RPIP-72",
+      "githubUrl": "https://github.com/rocket-pool/RPIPs/blob/main/RPIPs/RPIP-72.md"
+    },
+    {
+      "number": 71,
+      "filename": "RPIP-71.md",
+      "title": "rETH Withdrawal liquidity via EIP-7002",
+      "description": "Enable Rocket Ether stakers to trigger validator exits to access protocol liquidity for unstaking from Rocket Pool.",
+      "author": "knoshua (@knoshua)",
+      "status": "Review",
+      "type": "Protocol",
+      "category": "Core",
+      "created": "2025-05-14",
+      "requires": [],
+      "discussionsTo": "https://dao.rocketpool.net/t/rpip-71-reth-withdrawal-liquidity/3947",
+      "voteTo": null,
+      "voteDate": null,
+      "voteResult": null,
+      "abstract": "rETH is fully backed by staked ether but currently lacks a direct mechanism for stakers to signal a desire to exit. With the adoption of EIP-7002, Rocket Pool can implement execution-layer-triggered exits that respond to explicit rETH withdrawal requests without requiring coordination with node operators. This RPIP sp…",
+      "tags": [
+        "rETH",
+        "Smartnode",
+        "Megapool"
+      ],
+      "url": "https://rpips.rocketpool.net/RPIPs/RPIP-71",
+      "githubUrl": "https://github.com/rocket-pool/RPIPs/blob/main/RPIPs/RPIP-71.md"
+    },
+    {
+      "number": 70,
+      "filename": "RPIP-70.md",
+      "title": "Ronin Bridge Info",
+      "description": "Describing Ronin Bridge",
+      "author": "Valdorff (@Valdorff)",
+      "status": "Final",
+      "type": "Informational",
+      "category": null,
+      "created": "2024-04-14",
+      "requires": [],
+      "discussionsTo": null,
+      "voteTo": null,
+      "voteDate": null,
+      "voteResult": null,
+      "abstract": "This document is meant to record how the Ronin bridge is being deployed.",
+      "tags": [
+        "pDAO"
+      ],
+      "url": "https://rpips.rocketpool.net/RPIPs/RPIP-70",
+      "githubUrl": "https://github.com/rocket-pool/RPIPs/blob/main/RPIPs/RPIP-70.md"
+    },
+    {
+      "number": 69,
+      "filename": "RPIP-69.md",
+      "title": "Increasing GMC Share of Inflation",
+      "description": "Increase the GMC share of inflation to increase growth and efficiency",
+      "author": "ShfRyn (@shfryn)",
+      "status": "Final",
+      "type": "Protocol",
+      "category": "Core",
+      "created": "2025-05-24",
+      "requires": [
+        "RPIP-10"
+      ],
+      "discussionsTo": "https://dao.rocketpool.net/t/revised-gmc-split-proposal/3430",
+      "voteTo": "https://node.rocketpool.net/vote/proposal/3",
+      "voteDate": "2025-04-19",
+      "voteResult": null,
+      "abstract": "This RPIP increases the share of inflation to the GMC from 20.5% to 25%. The share to the Reserve Treasury is reduced from 29.5% to 25% to fund this.",
+      "tags": [
+        "RPL",
+        "pDAO"
+      ],
+      "url": "https://rpips.rocketpool.net/RPIPs/RPIP-69",
+      "githubUrl": "https://github.com/rocket-pool/RPIPs/blob/main/RPIPs/RPIP-69.md"
+    },
+    {
+      "number": 68,
+      "filename": "RPIP-68.md",
+      "title": "Increasing oDAO Share of Inflation",
+      "description": "Increase the oDAO share of inflation to appropriately cover costs",
+      "author": "Valdorff (@Valdorff)",
+      "status": "Final",
+      "type": "Protocol",
+      "category": "Core",
+      "created": "2025-05-24",
+      "requires": [
+        "RPIP-24",
+        "RPIP-25"
+      ],
+      "discussionsTo": "https://dao.rocketpool.net/t/odao-inflation-vote/3525",
+      "voteTo": "https://vote.rocketpool.net/#/proposal/0x28bd6cfa9e8b6bb51f18ac8bae200fda31afabcd658ce4798631b9447379de9e",
+      "voteDate": "2025-03-19",
+      "voteResult": "Passed",
+      "abstract": "This RPIP increases the share of inflation to the oDAO from 1.5% to 2.5%. The share to the pDAO is reduced from 28.5% to 27.5% to fund this. The 70% share to node operators is unchanged.",
+      "tags": [
+        "RPL",
+        "pDAO",
+        "oDAO"
+      ],
+      "url": "https://rpips.rocketpool.net/RPIPs/RPIP-68",
+      "githubUrl": "https://github.com/rocket-pool/RPIPs/blob/main/RPIPs/RPIP-68.md"
+    },
+    {
+      "number": 67,
+      "filename": "RPIP-67.md",
+      "title": "Permissionless Dissolving",
+      "description": "Remove a current oDAO duty by making it permissionless",
+      "author": "Valdorff (@Valdorff)",
+      "status": "Withdrawn",
+      "type": "Protocol",
+      "category": "Core",
+      "created": "2025-02-05",
+      "requires": [
+        "RPIP-59"
+      ],
+      "discussionsTo": "https://dao.rocketpool.net/t/saturn-follow-up-votes-1/3504",
+      "voteTo": null,
+      "voteDate": null,
+      "voteResult": null,
+      "abstract": "This RPIP supports a followup vote ratifying plans to tie up loose ends in the Saturn specification. It also provides a platform for community members to raise and discuss any as-yet-unnoticed problems in those plans.",
+      "tags": [
+        "Megapool",
+        "oDAO"
+      ],
+      "url": "https://rpips.rocketpool.net/RPIPs/RPIP-67",
+      "githubUrl": "https://github.com/rocket-pool/RPIPs/blob/main/RPIPs/RPIP-67.md"
+    },
+    {
+      "number": 66,
+      "filename": "RPIP-66.md",
+      "title": "Saturn Follow-up Vote No. 1",
+      "description": "Follow-up vote to tie up loose ends in the Saturn specification",
+      "author": "Valdorff (@Valdorff)",
+      "status": "Final",
+      "type": "Protocol",
+      "category": "Core",
+      "created": "2025-02-03",
+      "requires": [
+        "RPIP-46",
+        "RPIP-59"
+      ],
+      "discussionsTo": "https://dao.rocketpool.net/t/saturn-follow-up-votes-1/3504",
+      "voteTo": "https://vote.rocketpool.net/#/proposal/0xa7ba503f5f6916cba3803222aaf006b8dc35854e19fbac2f88f6eed06d0748ee",
+      "voteDate": "2025-03-19",
+      "voteResult": "Passed",
+      "abstract": "This RPIP supports a follow-up vote ratifying plans to tie up loose ends in the Saturn specification. It also provides a platform for community members to raise and discuss any as-yet-unnoticed problems in those plans.",
+      "tags": [
+        "NO",
+        "Megapool"
+      ],
+      "url": "https://rpips.rocketpool.net/RPIPs/RPIP-66",
+      "githubUrl": "https://github.com/rocket-pool/RPIPs/blob/main/RPIPs/RPIP-66.md"
+    },
+    {
+      "number": 65,
+      "filename": "RPIP-65.md",
+      "title": "Prioritize rETH Withdrawal Buffer",
+      "description": "Direct ETH from new mints to the rETH contract to prioritize withdrawal liquidity",
+      "author": "Valdorff (@Valdorff)",
+      "status": "Final",
+      "type": "Protocol",
+      "category": "Core",
+      "created": "2025-02-03",
+      "requires": [],
+      "discussionsTo": "https://dao.rocketpool.net/t/saturn-follow-up-votes-1/3504",
+      "voteTo": "https://vote.rocketpool.net/#/proposal/0x336703585e799cfca97598b9c5edea5c930a77516e88b351c82a6735d28dd913",
+      "voteDate": "2025-03-19",
+      "voteResult": "Passed",
+      "abstract": "This RPIP proposes a small change to hopefully be included in Saturn 1. Currently, there are 2 different flows for ETH in the protocol: ETH from rewards and exits goes to the rETH contract, while ETH from new rETH mints and new minipool deposits goes to the deposit pool (in the latter case after 1 ETH is put on the be…",
+      "tags": [
+        "rETH",
+        "NO",
+        "Megapool"
+      ],
+      "url": "https://rpips.rocketpool.net/RPIPs/RPIP-65",
+      "githubUrl": "https://github.com/rocket-pool/RPIPs/blob/main/RPIPs/RPIP-65.md"
+    },
+    {
+      "number": 64,
+      "filename": "RPIP-64.md",
+      "title": "On-Chain pDAO Quora",
+      "description": "This proposal defines initial values for the quorum parameters of the on-chain pDAO.",
+      "author": "haloooloolo (@haloooloolo)",
+      "status": "Final",
+      "type": "Protocol",
+      "category": null,
+      "created": "2025-01-11",
+      "requires": [
+        "RPIP-4",
+        "RPIP-33"
+      ],
+      "discussionsTo": "https://dao.rocketpool.net/t/on-chain-quorum-initialization-poap/3474",
+      "voteTo": "https://vote.rocketpool.net/#/proposal/0x0e3d55efdb9a1780a5a314cd24c61f7167b9ae10ad2bbf85c8dcc7acbe0fb692",
+      "voteDate": "2025-02-17",
+      "voteResult": "Passed",
+      "abstract": "This proposal aims to define initial quorum values for the Rocket Pool Protocol DAO ahead of its first on-chain vote. RPIP-33 introduced a standard vote quorum analogous to the pre-existing Snapshot quorum. Moreover, it added a veto quorum which, if met, allows for penalization of the vote's proposer. Both of these pa…",
+      "tags": [
+        "pDAO",
+        "Security"
+      ],
+      "url": "https://rpips.rocketpool.net/RPIPs/RPIP-64",
+      "githubUrl": "https://github.com/rocket-pool/RPIPs/blob/main/RPIPs/RPIP-64.md"
+    },
+    {
+      "number": 63,
+      "filename": "RPIP-63.md",
+      "title": "Houston Hotfix",
+      "description": "This proposal defines what is included in the Houston hotfix.",
+      "author": "langers (@langers), knoshua (@knoshua)",
+      "status": "Final",
+      "type": "Protocol",
+      "category": "Core",
+      "created": "2024-09-09",
+      "requires": [],
+      "discussionsTo": "https://dao.rocketpool.net/t/rpip-63-houston-hotfix/3269",
+      "voteTo": "https://vote.rocketpool.net/#/proposal/0x1d75c5247cf457d26fbf7f26622c21de912565256fc3273b92a40aa14dd1af3d",
+      "voteDate": "2024-10-14",
+      "voteResult": "Passed",
+      "abstract": "The Houston hotfix does not introduce new features but does include important changes to existing features that: - Fix a discovered bug with finalising legacy minipools - Resolves Immunefi bug bounty submissions regarding the onchain voting system - Improves Protocol DAO quorum default guardrail value (currently set t…",
+      "tags": [
+        "pDAO",
+        "Security"
+      ],
+      "url": "https://rpips.rocketpool.net/RPIPs/RPIP-63",
+      "githubUrl": "https://github.com/rocket-pool/RPIPs/blob/main/RPIPs/RPIP-63.md"
+    },
+    {
+      "number": 62,
+      "filename": "RPIP-62.md",
+      "title": "Tokenomics Rework Prelude",
+      "description": "This proposal aims to improve RPL tokenomics in the short term to unlock protocol growth.",
+      "author": "haloooloolo (@haloooloolo), knoshua (@knoshua)",
+      "status": "Final",
+      "type": "Protocol",
+      "category": "Core",
+      "created": "2024-07-25",
+      "requires": [
+        "RPIP-63"
+      ],
+      "discussionsTo": "https://dao.rocketpool.net/t/rpip-62-tokenomics-rework-prelude/3238",
+      "voteTo": "https://vote.rocketpool.net/#/proposal/0x7f6c978251e0ae752c619cc459331e5b3cc081aed13b133159b43fb6194b3304",
+      "voteDate": "2024-10-14",
+      "voteResult": "Passed",
+      "abstract": "This proposal aims to improve RPL tokenomics in the short term before the changes of RPIP-49 can be implemented. Minipools can be created without a minimum RPL requirement and at 5% contract commission. A temporary (until after Saturn 1) dynamic commission boost beyond this value is introduced. Total dynamic commissio…",
+      "tags": [
+        "RPL",
+        "pDAO",
+        "Megapool"
+      ],
+      "url": "https://rpips.rocketpool.net/RPIPs/RPIP-62",
+      "githubUrl": "https://github.com/rocket-pool/RPIPs/blob/main/RPIPs/RPIP-62.md"
+    },
+    {
+      "number": 61,
+      "filename": "RPIP-61.md",
+      "title": "Balance Submission Guardrail",
+      "description": "This proposal limits how much the oDAO can change the rETH exhange rate.",
+      "author": "knoshua (@knoshua)",
+      "status": "Final",
+      "type": "Protocol",
+      "category": "Core",
+      "created": "2024-05-27",
+      "requires": [],
+      "discussionsTo": "https://dao.rocketpool.net/t/rpip-balance-submission-guardrail/3010",
+      "voteTo": "https://vote.rocketpool.net/#/proposal/0x9dca81fc1c0fda1c8061912dd2d9fc616b10608d37ce7bbb7831f52103bfe334",
+      "voteDate": "2024-08-22",
+      "voteResult": "Passed",
+      "abstract": "This proposal limits how much the oDAO can change the rETH exchange rate (used for minting or burning rETH against ETH) in a single update. The limit is a protocol parameter controlled by the pDAO. The pDAO can't set it lower than a minimum value. The parameter can't be changed by the Security Council. This proposal a…",
+      "tags": [
+        "rETH",
+        "pDAO",
+        "oDAO",
+        "Security"
+      ],
+      "url": "https://rpips.rocketpool.net/RPIPs/RPIP-61",
+      "githubUrl": "https://github.com/rocket-pool/RPIPs/blob/main/RPIPs/RPIP-61.md"
+    },
+    {
+      "number": 60,
+      "filename": "RPIP-60.md",
+      "title": "Protocol Upgrade Guardrails",
+      "description": "Introduces a delay after protocol upgrades have been confirmed but prior to them coming into effect.",
+      "author": "Valdorff (@Valdorff)",
+      "status": "Living",
+      "type": "Protocol",
+      "category": "Core",
+      "created": "2024-03-08",
+      "requires": [],
+      "discussionsTo": "https://dao.rocketpool.net/tag/tokenomics-rework",
+      "voteTo": "https://vote.rocketpool.net/#/proposal/0xb0e1c82fdf83f31de7b8f84767a092fddfb21abb71d81ea3aeec9acdcf43902d",
+      "voteDate": "2024-08-21",
+      "voteResult": "Passed",
+      "abstract": "Regularly scheduled protocol upgrades now have a delay between when they are passed, and when they are executed. Additionally, the security council may veto contract upgrades. The veto power should not be used lightly, and misuse may result in the replacement of the security council by the pDAO.",
+      "tags": [
+        "pDAO",
+        "Smartnode",
+        "Security"
+      ],
+      "url": "https://rpips.rocketpool.net/RPIPs/RPIP-60",
+      "githubUrl": "https://github.com/rocket-pool/RPIPs/blob/main/RPIPs/RPIP-60.md"
+    },
+    {
+      "number": 59,
+      "filename": "RPIP-59.md",
+      "title": "Deposit Mechanics",
+      "description": "Describes the mechanics of node operator deposits and validator creation, including standard and express queues.",
+      "author": "knoshua (@knoshua), Valdorff (@Valdorff)",
+      "status": "Living",
+      "type": "Protocol",
+      "category": "Core",
+      "created": "2024-03-08",
+      "requires": [
+        "RPIP-43",
+        "RPIP-44"
+      ],
+      "discussionsTo": "https://dao.rocketpool.net/tag/tokenomics-rework",
+      "voteTo": "https://vote.rocketpool.net/#/proposal/0xb0e1c82fdf83f31de7b8f84767a092fddfb21abb71d81ea3aeec9acdcf43902d",
+      "voteDate": "2024-08-21",
+      "voteResult": "Passed",
+      "abstract": "Defines the queue structures that govern validator deposits and the overall deposit process for Rocket Pool node operators. The standard and express queue structures give mild priority to existing Rocket Pool node operators and initial node operator deposits through a ticket system. This proposal also changes the depo…",
+      "tags": [
+        "NO",
+        "pDAO",
+        "Megapool"
+      ],
+      "url": "https://rpips.rocketpool.net/RPIPs/RPIP-59",
+      "githubUrl": "https://github.com/rocket-pool/RPIPs/blob/main/RPIPs/RPIP-59.md"
+    },
+    {
+      "number": 58,
+      "filename": "RPIP-58.md",
+      "title": "MEV Penalty Guardrail",
+      "description": "This proposal introduces a limit on the total number of MEV penalties that the oDAO can apply to minipools in one week.",
+      "author": "knoshua (@knoshua)",
+      "status": "Final",
+      "type": "Protocol",
+      "category": "Core",
+      "created": "2024-05-22",
+      "requires": [],
+      "discussionsTo": "https://dao.rocketpool.net/t/rpip-mev-penalty-guardrail/3009",
+      "voteTo": "https://vote.rocketpool.net/#/proposal/0x0ef59a46bfe8f6c780d8d9571c38d2bba23d2350139f95396b05f7e2cccac4dd",
+      "voteDate": "2024-08-22",
+      "voteResult": "Passed",
+      "abstract": "This proposal introduces a global limit on the total number of MEV penalties that the oDAO can apply to minipools in one week. The limit is a protocol parameter controlled by the pDAO. The pDAO can't set it lower than a minimum value. The parameter can't be changed by the Security Council.",
+      "tags": [
+        "pDAO",
+        "oDAO",
+        "Security"
+      ],
+      "url": "https://rpips.rocketpool.net/RPIPs/RPIP-58",
+      "githubUrl": "https://github.com/rocket-pool/RPIPs/blob/main/RPIPs/RPIP-58.md"
+    },
+    {
+      "number": 57,
+      "filename": "RPIP-57.md",
+      "title": "Node Distributor User Fund Unbundling",
+      "description": "Guarantee that anyone can distribute ETH in Node Distributors.",
+      "author": "knoshua (@knoshua)",
+      "status": "Final",
+      "type": "Protocol",
+      "category": "Core",
+      "created": "2024-05-20",
+      "requires": [],
+      "discussionsTo": "https://dao.rocketpool.net/t/rpip-node-distributor-user-fund-unbundling/3008",
+      "voteTo": "https://vote.rocketpool.net/#/proposal/0xe1bc8912b80c24a324b71b718affbb2efc4299ac5d28b9b325ec375bac4b4196",
+      "voteDate": "2024-08-22",
+      "voteResult": "Passed",
+      "abstract": "A proposal to guarantee that anyone can distribute ETH in Node Distributors (where execution layer rewards for people not in the smoothing pool go). If a withdrawal address is not able to accept the share belonging to the node operator, the value is stored in their balance and only the share belonging to rETH is sent.…",
+      "tags": [
+        "rETH",
+        "NO",
+        "pDAO",
+        "Smartnode"
+      ],
+      "url": "https://rpips.rocketpool.net/RPIPs/RPIP-57",
+      "githubUrl": "https://github.com/rocket-pool/RPIPs/blob/main/RPIPs/RPIP-57.md"
+    },
+    {
+      "number": 56,
+      "filename": "RPIP-56.md",
+      "title": "Upgrade Informational - Saturn 2",
+      "description": "An unoffical community resource to track contents and information about the Saturn 2 upgrade.",
+      "author": "LongForWisdom (@LongForWisdom)",
+      "status": "Living",
+      "type": "Informational",
+      "category": null,
+      "created": "2024-05-20",
+      "requires": [
+        "RPIP-42",
+        "RPIP-44",
+        "RPIP-46"
+      ],
+      "discussionsTo": null,
+      "voteTo": null,
+      "voteDate": null,
+      "voteResult": null,
+      "abstract": "This unofficial community RPIP lists the estimated contents of the Rocket Pool Saturn 2 upgrade. This information has not been reviewed or endorsed by the Rocket Pool core development team at this time. This RPIP should be marked as Final once this upgrade has taken place.",
+      "tags": [
+        "Smartnode",
+        "Megapool"
+      ],
+      "url": "https://rpips.rocketpool.net/RPIPs/RPIP-56",
+      "githubUrl": "https://github.com/rocket-pool/RPIPs/blob/main/RPIPs/RPIP-56.md"
+    },
+    {
+      "number": 55,
+      "filename": "RPIP-55.md",
+      "title": "Upgrade Informational - Saturn 1",
+      "description": "An unoffical community resource to track contents and information about the Saturn 1 upgrade.",
+      "author": "LongForWisdom (@LongForWisdom)",
+      "status": "Living",
+      "type": "Informational",
+      "category": null,
+      "created": "2024-05-20",
+      "requires": [
+        "RPIP-30",
+        "RPIP-42",
+        "RPIP-46",
+        "RPIP-47"
+      ],
+      "discussionsTo": null,
+      "voteTo": null,
+      "voteDate": null,
+      "voteResult": null,
+      "abstract": "This unofficial community RPIP lists the estimated contents of the Rocket Pool Saturn 1 upgrade. This information has not been reviewed or endorsed by the Rocket Pool core development team at this time. This RPIP should be marked as Final once this upgrade has taken place.",
+      "tags": [
+        "Smartnode",
+        "Megapool"
+      ],
+      "url": "https://rpips.rocketpool.net/RPIPs/RPIP-55",
+      "githubUrl": "https://github.com/rocket-pool/RPIPs/blob/main/RPIPs/RPIP-55.md"
+    },
+    {
+      "number": 54,
+      "filename": "RPIP-54.md",
+      "title": "Upgrade Informational - Houston",
+      "description": "An unofficial community resource to track contents and information about the Houston upgrade.",
+      "author": "LongForWisdom (@LongForWisdom)",
+      "status": "Final",
+      "type": "Informational",
+      "category": null,
+      "created": "2024-05-20",
+      "requires": [
+        "RPIP-31",
+        "RPIP-32",
+        "RPIP-33",
+        "RPIP-35"
+      ],
+      "discussionsTo": null,
+      "voteTo": null,
+      "voteDate": null,
+      "voteResult": null,
+      "abstract": "This unofficial community RPIP lists the estimated contents of the Rocket Pool Houston upgrade. This information has not been reviewed or endorsed by the Rocket Pool core development team at this time. This RPIP should be marked as Final once this upgrade has taken place.",
+      "tags": [
+        "Smartnode"
+      ],
+      "url": "https://rpips.rocketpool.net/RPIPs/RPIP-54",
+      "githubUrl": "https://github.com/rocket-pool/RPIPs/blob/main/RPIPs/RPIP-54.md"
+    },
+    {
+      "number": 53,
+      "filename": "RPIP-53.md",
+      "title": "Rewards Tree v10 Specification",
+      "description": "Adjusts the rewards file to account for Houston changes, generalizing rewards from nodes to claimers and supporting the RPL withdrawal address",
+      "author": "Joe Clapis (@jcrtp), Jacob Shufro (@jshufro)",
+      "status": "Withdrawn",
+      "type": "Protocol",
+      "category": null,
+      "created": "2024-04-19",
+      "requires": [],
+      "discussionsTo": "https://dao.rocketpool.net/t/rewards-tree-spec-v10/2937",
+      "voteTo": null,
+      "voteDate": null,
+      "voteResult": null,
+      "abstract": "The incoming Houston upgrade introduces RPIP-31 - the RPL withdrawal address. This is a supplementary setting, different from the \"regular\" withdrawal address used in Atlas and below, that node operators can opt into. It's intended to specify a \"secondary\" withdrawal address that the node's RPL rewards will be sent to…",
+      "tags": [
+        "RPL",
+        "Smartnode"
+      ],
+      "url": "https://rpips.rocketpool.net/RPIPs/RPIP-53",
+      "githubUrl": "https://github.com/rocket-pool/RPIPs/blob/main/RPIPs/RPIP-53.md"
+    },
+    {
+      "number": 52,
+      "filename": "RPIP-52.md",
+      "title": "Rewards Tree v9 Specification",
+      "description": "Specifies how RPL Inflation and Smoothing Pool rewards are allocated to node operators",
+      "author": "Jacob Shufro (@jshufro), Ramana Kumar (@xrchz), Joe Clapis (@jcrtp)",
+      "status": "Final",
+      "type": "Protocol",
+      "category": null,
+      "created": "2024-04-15",
+      "requires": [],
+      "discussionsTo": "https://dao.rocketpool.net/t/rewards-tree-spec-v9/2928",
+      "voteTo": "https://vote.rocketpool.net/#/proposal/0xf9196fa7e0e82418bbfa69cbd06f0bad796218eac4538b9153cbc78fe924994f",
+      "voteDate": "2024-05-23",
+      "voteResult": "Passed",
+      "abstract": "This RPIP modifies the Rewards Tree Specification described in RPIP-51 to add formal specifications for the format of the Rewards Tree file. This file previously had an unspecified format- the Oracle DAO simply produced equivalent files by way of using the same implementation. If this RPIP is approved, the Oracle DAO…",
+      "tags": [
+        "NO",
+        "RPL",
+        "oDAO"
+      ],
+      "url": "https://rpips.rocketpool.net/RPIPs/RPIP-52",
+      "githubUrl": "https://github.com/rocket-pool/RPIPs/blob/main/RPIPs/RPIP-52.md"
+    },
+    {
+      "number": 51,
+      "filename": "RPIP-51.md",
+      "title": "Current Rewards Tree Specification",
+      "description": "Specifies how RPL Inflation and Smoothing Pool rewards are allocated to node operators",
+      "author": "Ramana Kumar (@xrchz), Joe Clapis (@jcrtp)",
+      "status": "Final",
+      "type": "Informational",
+      "category": null,
+      "created": "2024-04-09",
+      "requires": [],
+      "discussionsTo": "https://github.com/rocket-pool/rocketpool-research/issues",
+      "voteTo": null,
+      "voteDate": null,
+      "voteResult": null,
+      "abstract": "This RPIP describes the current state of the specification of the Rocket Pool rewards system (first introduced in Redstone) for node operators, wherein ETH and RPL rewards are allocated at regular intervals to staking nodes.",
+      "tags": [
+        "NO",
+        "RPL"
+      ],
+      "url": "https://rpips.rocketpool.net/RPIPs/RPIP-51",
+      "githubUrl": "https://github.com/rocket-pool/RPIPs/blob/main/RPIPs/RPIP-51.md"
+    },
+    {
+      "number": 50,
+      "filename": "RPIP-50.md",
+      "title": "RPL Buy & LP",
+      "description": "Direct revenue surplus from borrowed ETH to buy 90:10 RPL/rETH liquidity pool shares.",
+      "author": "Valdorff (@Valdorff)",
+      "status": "Draft",
+      "type": "Protocol",
+      "category": "Core",
+      "created": "2024-03-22",
+      "requires": [],
+      "discussionsTo": null,
+      "voteTo": null,
+      "voteDate": null,
+      "voteResult": null,
+      "abstract": "This proposal establishes a contract that holds ETH from protocol revenue and allows it to be used for single-asset deposits in a specified RPL/rETH pool. This serves as a form of market buy and provides significant liquidity depth for RPL buying/selling.",
+      "tags": [
+        "rETH",
+        "RPL",
+        "pDAO"
+      ],
+      "url": "https://rpips.rocketpool.net/RPIPs/RPIP-50",
+      "githubUrl": "https://github.com/rocket-pool/RPIPs/blob/main/RPIPs/RPIP-50.md"
+    },
+    {
+      "number": 49,
+      "filename": "RPIP-49.md",
+      "title": "2024 Tokenomics Rework Info",
+      "description": "Provides an introduction and overview of the 2024 community tokenomics rework, its likely contents, and its current status.",
+      "author": "Valdorff (@Valdorff), LongForWisdom (@LongForWisdom)",
+      "status": "Living",
+      "type": "Informational",
+      "category": null,
+      "created": "2024-03-08",
+      "requires": [],
+      "discussionsTo": "https://dao.rocketpool.net/tag/tokenomics-rework",
+      "voteTo": "https://vote.rocketpool.net/#/proposal/0xb0e1c82fdf83f31de7b8f84767a092fddfb21abb71d81ea3aeec9acdcf43902d",
+      "voteDate": "2024-08-21",
+      "voteResult": "Passed",
+      "abstract": "This informational RPIP provides an introduction and overview of the 2024 community tokenomics rework, its likely contents, and its current status. It exists to explain the overall tokenomics proposal as it's currently envisioned by contributing community members. This RPIP lists and briefly describes the rework's com…",
+      "tags": [
+        "RPL",
+        "pDAO"
+      ],
+      "url": "https://rpips.rocketpool.net/RPIPs/RPIP-49",
+      "githubUrl": "https://github.com/rocket-pool/RPIPs/blob/main/RPIPs/RPIP-49.md"
+    },
+    {
+      "number": 48,
+      "filename": "RPIP-48.md",
+      "title": "Lower Minipool Requirements",
+      "description": "obsoleted",
+      "author": "Valdorff (@Valdorff)",
+      "status": "Withdrawn",
+      "type": "Protocol",
+      "category": "Core",
+      "created": "2024-03-15",
+      "requires": [],
+      "discussionsTo": null,
+      "voteTo": null,
+      "voteDate": null,
+      "voteResult": null,
+      "abstract": "The contents of this RPIP have been subsumed by RPIP-42.",
+      "tags": [
+        "NO"
+      ],
+      "url": "https://rpips.rocketpool.net/RPIPs/RPIP-48",
+      "githubUrl": "https://github.com/rocket-pool/RPIPs/blob/main/RPIPs/RPIP-48.md"
+    },
+    {
+      "number": 47,
+      "filename": "RPIP-47.md",
+      "title": "Enable Forced Delegate Upgrades",
+      "description": "Allows protocol governance to force upgrade megapool delegates after a Rocket Pool protocol upgrade takes place, and a grace period has expired.",
+      "author": "LongForWisdom(@LongForWisdom), Valdorff (@Valdorff)",
+      "status": "Living",
+      "type": "Protocol",
+      "category": "Core",
+      "created": "2024-03-08",
+      "requires": [
+        "RPIP-43"
+      ],
+      "discussionsTo": "https://dao.rocketpool.net/tag/tokenomics-rework",
+      "voteTo": "https://vote.rocketpool.net/#/proposal/0xb0e1c82fdf83f31de7b8f84767a092fddfb21abb71d81ea3aeec9acdcf43902d",
+      "voteDate": "2024-08-21",
+      "voteResult": "Passed",
+      "abstract": "Currently, node operators can choose to upgrade (or not) for their minipool delegate (the contract at the Ethereum withdrawal address that governs how funds are disbursed, among other things). This (a) means the protocol can only effect change in ways that are in the interest of individual NOs, and (b) makes it more c…",
+      "tags": [
+        "NO",
+        "pDAO",
+        "Smartnode",
+        "Megapool"
+      ],
+      "url": "https://rpips.rocketpool.net/RPIPs/RPIP-47",
+      "githubUrl": "https://github.com/rocket-pool/RPIPs/blob/main/RPIPs/RPIP-47.md"
+    },
+    {
+      "number": 46,
+      "filename": "RPIP-46.md",
+      "title": "Universal Adjustable Revenue Split",
+      "description": "Allow the revenue from borrowed ETH (aka, rETH commission) to be split between fixed targets; the relative split between targets is adjustable.",
+      "author": "Valdorff (@Valdorff)",
+      "status": "Living",
+      "type": "Protocol",
+      "category": "Core",
+      "created": "2024-03-08",
+      "requires": [
+        "RPIP-45",
+        "RPIP-50"
+      ],
+      "discussionsTo": "https://dao.rocketpool.net/tag/tokenomics-rework",
+      "voteTo": "https://vote.rocketpool.net/#/proposal/0xb0e1c82fdf83f31de7b8f84767a092fddfb21abb71d81ea3aeec9acdcf43902d",
+      "voteDate": "2024-08-21",
+      "voteResult": "Passed",
+      "abstract": "Currently, the commission determines the payout of revenue split between rETH and each specific minipool. Other parties, such as RPL, gain value indirectly. This proposal allows for splitting revenue between four initial parties: rETH (the main product), node operators (the decentralized operators actually staking), v…",
+      "tags": [
+        "rETH",
+        "NO",
+        "RPL",
+        "pDAO"
+      ],
+      "url": "https://rpips.rocketpool.net/RPIPs/RPIP-46",
+      "githubUrl": "https://github.com/rocket-pool/RPIPs/blob/main/RPIPs/RPIP-46.md"
+    },
+    {
+      "number": 45,
+      "filename": "RPIP-45.md",
+      "title": "RPL Burn",
+      "description": "Direct revenue surplus from borrowed ETH to buy and burn permissionlessly provided RPL.",
+      "author": "Valdorff (@Valdorff)",
+      "status": "Draft",
+      "type": "Protocol",
+      "category": "Core",
+      "created": "2024-03-08",
+      "requires": [],
+      "discussionsTo": null,
+      "voteTo": null,
+      "voteDate": null,
+      "voteResult": null,
+      "abstract": "This proposal establishes a contract that holds ETH from protocol revenue and allows for RPL to be burned in exchange for that protocol ETH. This provides direct utility to the RPL token.",
+      "tags": [
+        "RPL",
+        "pDAO"
+      ],
+      "url": "https://rpips.rocketpool.net/RPIPs/RPIP-45",
+      "githubUrl": "https://github.com/rocket-pool/RPIPs/blob/main/RPIPs/RPIP-45.md"
+    },
+    {
+      "number": 44,
+      "filename": "RPIP-44.md",
+      "title": "Integrating Execution Layer Triggerable Exits",
+      "description": "Describes how execution layer triggerable exits (per EIP-7002) will be used within Rocket Pool.",
+      "author": "Ramana (@xrchz), Knoshua (@knoshua)",
+      "status": "Living",
+      "type": "Protocol",
+      "category": "Core",
+      "created": "2024-03-05",
+      "requires": [
+        "RPIP-43",
+        "RPIP-7002"
+      ],
+      "discussionsTo": "https://dao.rocketpool.net/tag/tokenomics-rework",
+      "voteTo": "https://vote.rocketpool.net/#/proposal/0xb0e1c82fdf83f31de7b8f84767a092fddfb21abb71d81ea3aeec9acdcf43902d",
+      "voteDate": "2024-08-21",
+      "voteResult": "Passed",
+      "abstract": "This proposal specifies when execution layer triggerable exits as defined in EIP-7002 will be used by Rocket Pool contracts. There are two enumerated use cases. The first is that the node operator may freely request exits of their validators. The second is a mechanism that allows any user to forcibly exit a node opera…",
+      "tags": [
+        "NO",
+        "pDAO",
+        "Smartnode",
+        "Megapool"
+      ],
+      "url": "https://rpips.rocketpool.net/RPIPs/RPIP-44",
+      "githubUrl": "https://github.com/rocket-pool/RPIPs/blob/main/RPIPs/RPIP-44.md"
+    },
+    {
+      "number": 43,
+      "filename": "RPIP-43.md",
+      "title": "Megapools",
+      "description": "A single contract per node operator that can be used as an Ethereum withdrawal address for multiple validators. Also allows for ETH-only node operation.",
+      "author": "Valdorff (@Valdorff), Knoshua (@knoshua), NonFungibleYokem (@yokem55), Ramana (@xrchz)",
+      "status": "Living",
+      "type": "Protocol",
+      "category": "Core",
+      "created": "2024-03-05",
+      "requires": [
+        "RPIP-30",
+        "RPIP-46",
+        "RPIP-4788"
+      ],
+      "discussionsTo": "https://dao.rocketpool.net/tag/tokenomics-rework",
+      "voteTo": "https://vote.rocketpool.net/#/proposal/0xb0e1c82fdf83f31de7b8f84767a092fddfb21abb71d81ea3aeec9acdcf43902d",
+      "voteDate": "2024-08-21",
+      "voteResult": "Passed",
+      "abstract": "This proposal drastically reduces the gas to add validators and distribute rewards for them. It does so by creating a single contract that can be used as the Ethereum withdrawal address for any number of validators. In addition, the contract will facilitate the application of megapool-level penalties, as opposed to th…",
+      "tags": [
+        "NO",
+        "pDAO",
+        "Megapool"
+      ],
+      "url": "https://rpips.rocketpool.net/RPIPs/RPIP-43",
+      "githubUrl": "https://github.com/rocket-pool/RPIPs/blob/main/RPIPs/RPIP-43.md"
+    },
+    {
+      "number": 42,
+      "filename": "RPIP-42.md",
+      "title": "Bond Curves",
+      "description": "Introduce smaller ETH bonds to improve capital efficiency for node operators while maintaining the security of the Rocket Pool protocol.",
+      "author": "Valdorff (@Valdorff)",
+      "status": "Living",
+      "type": "Protocol",
+      "category": "Core",
+      "created": "2024-03-08",
+      "requires": [
+        "RPIP-43",
+        "RPIP-44"
+      ],
+      "discussionsTo": "https://dao.rocketpool.net/tag/tokenomics-rework",
+      "voteTo": "https://vote.rocketpool.net/#/proposal/0xb0e1c82fdf83f31de7b8f84767a092fddfb21abb71d81ea3aeec9acdcf43902d",
+      "voteDate": "2024-08-21",
+      "voteResult": "Passed",
+      "abstract": "This proposal dramatically increases the LTV used in the protocol (loan to value; the amount of ETH that can be borrowed per unit of bonded ETH). It does this safely by: - Enabling megapool-level penalties to mitigate/discourage MEV theft - Using forced exits as needed (see the required RPIP-44) - Starting with lower…",
+      "tags": [
+        "NO",
+        "pDAO",
+        "Megapool"
+      ],
+      "url": "https://rpips.rocketpool.net/RPIPs/RPIP-42",
+      "githubUrl": "https://github.com/rocket-pool/RPIPs/blob/main/RPIPs/RPIP-42.md"
+    },
+    {
+      "number": 41,
+      "filename": "RPIP-41.md",
+      "title": "Committee Stipends",
+      "description": "Defines stipends for members of pDAO committees.",
+      "author": "LongForWisdom (@LongForWisdom), Patrick_J",
+      "status": "Final",
+      "type": "Meta",
+      "category": null,
+      "created": "2024-03-04",
+      "requires": [
+        "RPIP-10",
+        "RPIP-40"
+      ],
+      "discussionsTo": "https://dao.rocketpool.net/t/rpip-41-committee-stipends/2824",
+      "voteTo": "https://vote.rocketpool.net/#/proposal/0xe89ab0a846846884b088ba4ec5e37fb4ecb1a3a5b9639c53ee480055570c53d2",
+      "voteDate": "2024-05-10",
+      "voteResult": "Passed",
+      "abstract": "This RPIP defines stipends for members of pDAO committees. The total stipend budget for a given committee is calculated based on the number of members for that committee, the target hours per month for that committee, and the global stipend rate which is the same for all committees. Committees may split their stipend…",
+      "tags": [
+        "pDAO"
+      ],
+      "url": "https://rpips.rocketpool.net/RPIPs/RPIP-41",
+      "githubUrl": "https://github.com/rocket-pool/RPIPs/blob/main/RPIPs/RPIP-41.md"
+    },
+    {
+      "number": 40,
+      "filename": "RPIP-40.md",
+      "title": "Updating of Grants Management Committee 2",
+      "description": "Replaces RPIP-26, which described the guiding principles, selection of, operation of, and governance of the Grants and Bounties Management Committee.",
+      "author": "ShfRyn (@ShfRyn), Calurduran (@dafuerstman), Valdorff (@Valdorff)",
+      "status": "Final",
+      "type": "Meta",
+      "category": null,
+      "created": "2024-02-20",
+      "requires": [
+        "RPIP-18",
+        "RPIP-26"
+      ],
+      "discussionsTo": "https://dao.rocketpool.net/t/gmc-updates-proposal/2750",
+      "voteTo": "https://vote.rocketpool.net/#/proposal/0xe53f98bba8797bfa6ddaf4fd20809c53fabca4aaa9b00d09557e6f270634b820",
+      "voteDate": "2024-03-28",
+      "voteResult": "Passed",
+      "abstract": "RPIP-10 sets aside 30% of the pDAO budget for Grants and Bounties. The details of the mechanics of awarding grants and bounties were discussed in a forum post and in the Grants thread on the Discord Governance channel. Based on that previous work, we would like to suggest an outline for a Grants and Bounties Managemen…",
+      "tags": [
+        "pDAO"
+      ],
+      "url": "https://rpips.rocketpool.net/RPIPs/RPIP-40",
+      "githubUrl": "https://github.com/rocket-pool/RPIPs/blob/main/RPIPs/RPIP-40.md"
+    },
+    {
+      "number": 39,
+      "filename": "RPIP-39.md",
+      "title": "Bounty Incentives",
+      "description": "Proposes to allow the Grants Management Committee to pay out incentives to community members engaging with the bounty system.",
+      "author": "LongForWisdom (@LongForWisdom)",
+      "status": "Final",
+      "type": "Meta",
+      "category": null,
+      "created": "2024-02-16",
+      "requires": [
+        "RPIP-40"
+      ],
+      "discussionsTo": "https://dao.rocketpool.net/t/rpip-39-bounty-incentives/2753",
+      "voteTo": "https://vote.rocketpool.net/#/proposal/0xde403d91a1d45e958b4ad3c98c45bd07b219a5d498e81a4ade91431a0a979da9",
+      "voteDate": "2024-04-24",
+      "voteResult": "Passed",
+      "abstract": "This RPIP proposes to allow the Grants Management Committee to pay out incentives to community members engaging with the bounty system. Incentives are limited to 10% of the total bounty reward amount. The allocation method for bounty incentives is left to the GMC to determine. These incentives would be paid out of the…",
+      "tags": [
+        "pDAO"
+      ],
+      "url": "https://rpips.rocketpool.net/RPIPs/RPIP-39",
+      "githubUrl": "https://github.com/rocket-pool/RPIPs/blob/main/RPIPs/RPIP-39.md"
+    },
+    {
+      "number": 38,
+      "filename": "RPIP-38.md",
+      "title": "Modify or Decline Eigenlayer Integration (BA082401)",
+      "description": "Appeals GMC decision on BA082401 and seeks the opinion of the pDAO",
+      "author": "Patches (@jshufro)",
+      "status": "Final",
+      "type": "Meta",
+      "category": null,
+      "created": "2024-02-06",
+      "requires": [],
+      "discussionsTo": "https://dao.rocketpool.net/t/eigenlayer-integration-bounty-challenge/2703",
+      "voteTo": "https://vote.rocketpool.net/#/proposal/0xf740f3ccae647ee153cd243c6a6a5f83623ad77e9ac459f6602e3170ec75a438, https://vote.rocketpool.net/#/proposal/0x4235c80d6bb874659142b82dfff54b62a117dfe2e97a5328be9b674e7a3c1bee",
+      "voteDate": "2024-03-19",
+      "voteResult": "Rejected",
+      "abstract": "This proposal looks to challenge the GMC decision on application BA082401, the funding of an integration with Eigenlayer.",
+      "tags": [
+        "pDAO"
+      ],
+      "url": "https://rpips.rocketpool.net/RPIPs/RPIP-38",
+      "githubUrl": "https://github.com/rocket-pool/RPIPs/blob/main/RPIPs/RPIP-38.md"
+    },
+    {
+      "number": 37,
+      "filename": "RPIP-37.md",
+      "title": "Protocol Development",
+      "description": "Determines the process around core protocol development and funding",
+      "author": "Darren Langley (@langers)",
+      "status": "Obsolete",
+      "type": "Meta",
+      "category": null,
+      "created": "2023-10-31",
+      "requires": [],
+      "discussionsTo": "https://dao.rocketpool.net/t/dev-team-funding/2038",
+      "voteTo": "https://vote.rocketpool.net/#/proposal/0xcf65db682d2392ba723af437168b0fb528567f1765678d2ef88b92a0edc04b12",
+      "voteDate": "2024-02-12",
+      "voteResult": "Passed",
+      "abstract": "To ensure the long-term sustainability and continued innovation of the Rocket Pool protocol, this document lays out the high-level roles, responsibilities, processes, and funding for core protocol development.",
+      "tags": [
+        "pDAO"
+      ],
+      "url": "https://rpips.rocketpool.net/RPIPs/RPIP-37",
+      "githubUrl": "https://github.com/rocket-pool/RPIPs/blob/main/RPIPs/RPIP-37.md"
+    },
+    {
+      "number": 36,
+      "filename": "RPIP-36.md",
+      "title": "Committee Membership Record",
+      "description": "This RPIP records active committees and roles within the Rocket Pool DAO, alongside their current and historic membership.",
+      "author": "LongForWisdom (@LongForWisdom)",
+      "status": "Living",
+      "type": "Informational",
+      "category": null,
+      "created": "2023-11-03",
+      "requires": [
+        "RPIP-10"
+      ],
+      "discussionsTo": null,
+      "voteTo": null,
+      "voteDate": null,
+      "voteResult": null,
+      "abstract": "This informational RPIP lists the active committees and roles within the Rocket Pool DAO, gives a brief overview their purpose, and provides links to further information. It also contains current and historic membership information for each of these committees and roles.",
+      "tags": [
+        "pDAO"
+      ],
+      "url": "https://rpips.rocketpool.net/RPIPs/RPIP-36",
+      "githubUrl": "https://github.com/rocket-pool/RPIPs/blob/main/RPIPs/RPIP-36.md"
+    },
+    {
+      "number": 35,
+      "filename": "RPIP-35.md",
+      "title": "Time-based Balance and RPL Price Submissions",
+      "description": "Changes Balance and RPL Price submissions to be time-based",
+      "author": "Darren Langley (@langers), Kane Wallmann (@kanewallmann), Joe Clapis (@jcrtp)",
+      "status": "Final",
+      "type": "Protocol",
+      "category": "Core",
+      "created": "2023-11-10",
+      "requires": [],
+      "discussionsTo": "https://dao.rocketpool.net/t/rpip-35-time-based-balance-and-rpl-price-submissions/2419",
+      "voteTo": "https://vote.rocketpool.net/#/proposal/0x09a416966b94c739a46a6c886399acb61fe3378429a80193e75dd219fe2d6c2c",
+      "voteDate": "2023-12-20",
+      "voteResult": "Passed",
+      "abstract": "A proposal to change the Balance (used in rETH exchange calculation) and RPL Price submissions to be time-based, rather than block-based.",
+      "tags": [
+        "rETH",
+        "RPL",
+        "pDAO"
+      ],
+      "url": "https://rpips.rocketpool.net/RPIPs/RPIP-35",
+      "githubUrl": "https://github.com/rocket-pool/RPIPs/blob/main/RPIPs/RPIP-35.md"
+    },
+    {
+      "number": 34,
+      "filename": "RPIP-34.md",
+      "title": "Voted Operational Process Framework",
+      "description": "A framework for voting groups in the Rocket Pool DAOs to make operational decisions.",
+      "author": "LongForWisdom (@LongForWisdom)",
+      "status": "Stagnant",
+      "type": "Meta",
+      "category": null,
+      "created": "2023-10-13",
+      "requires": [],
+      "discussionsTo": "https://dao.rocketpool.net/t/rpip-34-voted-operational-processes/2283",
+      "voteTo": null,
+      "voteDate": null,
+      "voteResult": null,
+      "abstract": "The Voted Operational Process (VOP) Framework consists of VOP definitions, VOP records, VOP instances, and the VOP overview. VOP definitions are included in RPIPs and define how a specific operational process takes place. VOP records are also included in RPIPs and contain relevant information connected to the outcome…",
+      "tags": [
+        "pDAO"
+      ],
+      "url": "https://rpips.rocketpool.net/RPIPs/RPIP-34",
+      "githubUrl": "https://github.com/rocket-pool/RPIPs/blob/main/RPIPs/RPIP-34.md"
+    },
+    {
+      "number": 33,
+      "filename": "RPIP-33.md",
+      "title": "Implementation of an On-Chain pDAO",
+      "description": "To replace the current proposal execution process in the pDAO governance system with a trustless on-chain version.",
+      "author": "Kane Wallmann (@kanewallmann)",
+      "status": "Final",
+      "type": "Protocol",
+      "category": "Core",
+      "created": "2023-08-31",
+      "requires": [],
+      "discussionsTo": "https://dao.rocketpool.net/t/on-chain-pdao-replacement/1998",
+      "voteTo": "https://vote.rocketpool.net/#/proposal/0x1e3bd4ccfa96b5cf8da1ffec3ec7b257a51eb14fd1ef051dc0bfa26df3cd6190",
+      "voteDate": "2023-12-20",
+      "voteResult": "Passed",
+      "abstract": "This RPIP specifies an on-chain replacement for the pDAO governance system's execution process. It uses an optimistic fraud-proof system that allows any node operator to raise proposals and vote on proposals to adjust \"pDAO protocol parameters\" and spend treasury funds.",
+      "tags": [
+        "NO",
+        "pDAO",
+        "Smartnode"
+      ],
+      "url": "https://rpips.rocketpool.net/RPIPs/RPIP-33",
+      "githubUrl": "https://github.com/rocket-pool/RPIPs/blob/main/RPIPs/RPIP-33.md"
+    },
+    {
+      "number": 32,
+      "filename": "RPIP-32.md",
+      "title": "Stake ETH on behalf of node",
+      "description": "Enables an address to provide ETH to a node, allowing the node to make deposits using the provided ETH.",
+      "author": "Darren Langley (@langers), Kane Wallmann (@kanewallmann)",
+      "status": "Final",
+      "type": "Protocol",
+      "category": "Core",
+      "created": "2023-09-21",
+      "requires": [],
+      "discussionsTo": "https://dao.rocketpool.net/t/rpip-32-stake-eth-on-behalf-of-node/2252",
+      "voteTo": "https://vote.rocketpool.net/#/proposal/0xae1f102e7953322f31e07ee7512dd1fa4f0e1f1f9cf20643689c35274ec41516",
+      "voteDate": "2023-12-20",
+      "voteResult": "Passed",
+      "abstract": "A proposal to enable an independent address to fund a registered node with ETH. Subsequently, the node can utilise this ETH to make deposits, without having direct access to the ETH.",
+      "tags": [
+        "pDAO"
+      ],
+      "url": "https://rpips.rocketpool.net/RPIPs/RPIP-32",
+      "githubUrl": "https://github.com/rocket-pool/RPIPs/blob/main/RPIPs/RPIP-32.md"
+    },
+    {
+      "number": 31,
+      "filename": "RPIP-31.md",
+      "title": "RPL Withdrawal Address",
+      "description": "Adds an additional withdrawal address that facilitates splitting ETH bond and rewards from RPL bond and rewards",
+      "author": "Darren Langley (@langers), Kane Wallmann (@kanewallmann)",
+      "status": "Final",
+      "type": "Protocol",
+      "category": "Core",
+      "created": "2023-09-05",
+      "requires": [],
+      "discussionsTo": "https://dao.rocketpool.net/t/rpip-31-rpl-withdrawal-address/2251",
+      "voteTo": "https://vote.rocketpool.net/#/proposal/0x6f36fa8ee8c077cc8a6bd813fdb261ccf5d84f8fac253a33b6ddebeea73afd40",
+      "voteDate": "2023-12-20",
+      "voteResult": "Passed",
+      "abstract": "A proposal to add an additional withdrawal address that is the target for RPL bond withdrawals and RPL reward claims. Essentially there will be two withdrawal addresses: one for ETH; and one for RPL. The RPL withdrawal address will default to the ETH withdrawal address.",
+      "tags": [
+        "NO",
+        "RPL",
+        "pDAO"
+      ],
+      "url": "https://rpips.rocketpool.net/RPIPs/RPIP-31",
+      "githubUrl": "https://github.com/rocket-pool/RPIPs/blob/main/RPIPs/RPIP-31.md"
+    },
+    {
+      "number": 30,
+      "filename": "RPIP-30.md",
+      "title": "RPL Staking Rework",
+      "description": "Modifies RPL staking rewards to better align with protocol goals",
+      "author": "Valdorff (@Valdorff)",
+      "status": "Final",
+      "type": "Protocol",
+      "category": "Core",
+      "created": "2023-08-11",
+      "requires": [],
+      "discussionsTo": "https://dao.rocketpool.net/t/rpl-staking-rework-proposal/2090",
+      "voteTo": "https://vote.rocketpool.net/#/proposal/0xc308b1a5b311105027f2f5007a93d4d077ae6d166dd3a3d0ee5bbc5af7660761",
+      "voteDate": "2023-11-16",
+      "voteResult": "Passed",
+      "abstract": "Motivation RPL inflation can be seen as protocol revenue that we steer to various places to achieve protocol goals. This proposal looks to better align spending with protocol goals, specifically with the portion of inflation (70%) that goes to Node Operators today.",
+      "tags": [
+        "RPL",
+        "pDAO"
+      ],
+      "url": "https://rpips.rocketpool.net/RPIPs/RPIP-30",
+      "githubUrl": "https://github.com/rocket-pool/RPIPs/blob/main/RPIPs/RPIP-30.md"
+    },
+    {
+      "number": 29,
+      "filename": "RPIP-29.md",
+      "title": "GMC Grants, Bounties, Retrospective Awards Ledger",
+      "description": "This file records current grants, current bounties, current retrospective awards, past grants, past bounties, and past retrospective awards.",
+      "author": "ShfRyn (@ShfRyn)",
+      "status": "Living",
+      "type": "Informational",
+      "category": null,
+      "created": "2023-07-19",
+      "requires": [
+        "RPIP-18",
+        "RPIP-40"
+      ],
+      "discussionsTo": null,
+      "voteTo": null,
+      "voteDate": null,
+      "voteResult": null,
+      "abstract": "This file records current grants, current bounties, current retrospective awards, past grants, past bounties, and past retrospective awards.",
+      "tags": [
+        "pDAO"
+      ],
+      "url": "https://rpips.rocketpool.net/RPIPs/RPIP-29",
+      "githubUrl": "https://github.com/rocket-pool/RPIPs/blob/main/RPIPs/RPIP-29.md"
+    },
+    {
+      "number": 28,
+      "filename": "RPIP-28.md",
+      "title": "Deposits Under the Minimum",
+      "description": "Allow minipool deposits that include an appropriate RPL stake, even when under the \"minimum\" RPL threshold",
+      "author": "Valdorff (@Valdorff)",
+      "status": "Final",
+      "type": "Protocol",
+      "category": "Core",
+      "created": "2023-08-11",
+      "requires": [],
+      "discussionsTo": "https://dao.rocketpool.net/t/allow-minipool-deposits-while-under-min-rpl/2100",
+      "voteTo": "https://vote.rocketpool.net/#/proposal/0xc9dee9ae6bd16629aceb53990b609548cc6225ca4b2f40867ff989311c34f1c7",
+      "voteDate": "2023-11-16",
+      "voteResult": "Passed",
+      "abstract": "This proposal removes an incentive to create sock-puppet nodes by adding the ability to do a combined minipool deposit AND RPL stake. This would allow creating a new minipool even when under the minimum.",
+      "tags": [
+        "NO",
+        "RPL",
+        "pDAO"
+      ],
+      "url": "https://rpips.rocketpool.net/RPIPs/RPIP-28",
+      "githubUrl": "https://github.com/rocket-pool/RPIPs/blob/main/RPIPs/RPIP-28.md"
+    },
+    {
+      "number": 27,
+      "filename": "RPIP-27.md",
+      "title": "Fund Rocket Split (GA032303)",
+      "description": "Appeals GMC decision on GA032303 and funds Rocket Split",
+      "author": "knoshua (@knoshua)",
+      "status": "Final",
+      "type": "Meta",
+      "category": null,
+      "created": "2023-08-12",
+      "requires": [],
+      "discussionsTo": "https://dao.rocketpool.net/t/appeal-of-july-2023-gmc-results-rocket-split-ga032303/2085",
+      "voteTo": "https://vote.rocketpool.net/#/proposal/0x1f51dfd82b0e60d7a3b974c819f613ef035d35994293821b9b30db62872b1cc2",
+      "voteDate": "2023-09-11",
+      "voteResult": "Passed",
+      "abstract": "This proposal looks to challenge the GMC decision on application GA032303 (Rocket Split) and fund the project. During the July deliberations, the GMC misunderstood the proposal.",
+      "tags": [
+        "pDAO"
+      ],
+      "url": "https://rpips.rocketpool.net/RPIPs/RPIP-27",
+      "githubUrl": "https://github.com/rocket-pool/RPIPs/blob/main/RPIPs/RPIP-27.md"
+    },
+    {
+      "number": 26,
+      "filename": "RPIP-26.md",
+      "title": "Updating of Grants Management Committee",
+      "description": "Replaces RPIP-18, which described the guiding principles, selection of, operation of, and governance of the Grants and Bounties Management Committee.",
+      "author": "ShfRyn (@ShfRyn), Calurduran (@dafuerstman), Valdorff (@Valdorff)",
+      "status": "Obsolete",
+      "type": "Meta",
+      "category": null,
+      "created": "2023-06-14",
+      "requires": [],
+      "discussionsTo": "https://dao.rocketpool.net/t/updating-of-grants-management-committee/1968",
+      "voteTo": "https://vote.rocketpool.net/#/proposal/0xc1ece070feeb44115dbfd79827e10e35d86c93043e807369e54ec2d62a4fcace",
+      "voteDate": "2023-08-18",
+      "voteResult": "Passed",
+      "abstract": "RPIP-10 sets aside 30% of the pDAO budget for Grants and Bounties. The details of the mechanics of awarding grants and bounties were discussed in a forum post and in the Grants thread on the Discord Governance channel. Based on that previous work, we would like to suggest an outline for a Grants and Bounties Managemen…",
+      "tags": [
+        "pDAO"
+      ],
+      "url": "https://rpips.rocketpool.net/RPIPs/RPIP-26",
+      "githubUrl": "https://github.com/rocket-pool/RPIPs/blob/main/RPIPs/RPIP-26.md"
+    },
+    {
+      "number": 25,
+      "filename": "RPIP-25.md",
+      "title": "RPL Inflation Allocation",
+      "description": "Describes the planned usage of RPL inflation",
+      "author": "jasperthegovghost (@jasperthefriendlyghost), Valdorff (@Valdorff)",
+      "status": "Living",
+      "type": "Meta",
+      "category": null,
+      "created": "2023-06-02",
+      "requires": [],
+      "discussionsTo": "https://dao.rocketpool.net/t/odao-charter-draft-and-more/1832",
+      "voteTo": "https://vote.rocketpool.net/#/proposal/0x510383ca82a0096fa670a260692cf7a4097e199ce4f731dc4efd97a21f19f988",
+      "voteDate": "2023-07-17",
+      "voteResult": "Passed",
+      "abstract": "This RPIP provides the desired allocation of new inflation and provides context around that split.",
+      "tags": [
+        "RPL"
+      ],
+      "url": "https://rpips.rocketpool.net/RPIPs/RPIP-25",
+      "githubUrl": "https://github.com/rocket-pool/RPIPs/blob/main/RPIPs/RPIP-25.md"
+    },
+    {
+      "number": 24,
+      "filename": "RPIP-24.md",
+      "title": "oDAO Charter",
+      "description": "Describes what the oDAO is for and how it will operate",
+      "author": "Valdorff (@Valdorff)",
+      "status": "Living",
+      "type": "Meta",
+      "category": null,
+      "created": "2023-06-02",
+      "requires": [],
+      "discussionsTo": "https://dao.rocketpool.net/t/odao-charter-draft-and-more/1832",
+      "voteTo": "https://vote.rocketpool.net/#/proposal/0x07b38bcbd949923ba7d72f5832bca22e0a9354bce303602c802edf1046eb68fe",
+      "voteDate": "2023-07-17",
+      "voteResult": "Passed",
+      "abstract": "There is broad agreement that the Oracle DAO (oDAO) needs to be more clearly defined in terms of what they are expected to do, and how they are expected to do it. This document is intended to be a foundational definition document that will serve (a) the oDAO itself in answering \"what's the right thing to do\" in a give…",
+      "tags": [
+        "pDAO",
+        "oDAO"
+      ],
+      "url": "https://rpips.rocketpool.net/RPIPs/RPIP-24",
+      "githubUrl": "https://github.com/rocket-pool/RPIPs/blob/main/RPIPs/RPIP-24.md"
+    },
+    {
+      "number": 23,
+      "filename": "RPIP-23.md",
+      "title": "pDAO Charter",
+      "description": "Describes what the pDAO is for and how it will operate",
+      "author": "Valdorff (@Valdorff)",
+      "status": "Final",
+      "type": "Meta",
+      "category": null,
+      "created": "2023-06-02",
+      "requires": [],
+      "discussionsTo": "https://dao.rocketpool.net/t/odao-charter-draft-and-more/1832",
+      "voteTo": "https://vote.rocketpool.net/#/proposal/0xb9f389a5de8ae7d4356ef508fd5af7277fae88d66616fed5ef71aa9cc0f93fff",
+      "voteDate": "2023-07-17",
+      "voteResult": "Passed",
+      "abstract": "It would be useful to more explicitly define the Protocol DAO (pDAO) in terms of who they are, what they are expected to do, and how they are expected to do it. This document is intended to be a foundational definition document that will serve (a) the pDAO itself in answering \"what's the right thing to do\" in a given…",
+      "tags": [
+        "pDAO"
+      ],
+      "url": "https://rpips.rocketpool.net/RPIPs/RPIP-23",
+      "githubUrl": "https://github.com/rocket-pool/RPIPs/blob/main/RPIPs/RPIP-23.md"
+    },
+    {
+      "number": 22,
+      "filename": "RPIP-22.md",
+      "title": "Initial starting point \"oDAO charter draft and more\"",
+      "description": "An initial draft version of 3 documents as shared by the oDAO",
+      "author": "Valdorff (@Valdorff)",
+      "status": "Final",
+      "type": "Informational",
+      "category": null,
+      "created": "2023-05-26",
+      "requires": [],
+      "discussionsTo": "https://dao.rocketpool.net/t/odao-charter-draft-and-more/1832/2",
+      "voteTo": null,
+      "voteDate": null,
+      "voteResult": null,
+      "abstract": "This document is meant to simply record the initial draft state as drafted by the oDAO and shared on 2023-05-23. The only changes from the document presented to the greater community are the header, this abstract, no table of contents, and formatting with markdown.",
+      "tags": [
+        "NO",
+        "pDAO",
+        "oDAO"
+      ],
+      "url": "https://rpips.rocketpool.net/RPIPs/RPIP-22",
+      "githubUrl": "https://github.com/rocket-pool/RPIPs/blob/main/RPIPs/RPIP-22.md"
+    },
+    {
+      "number": 21,
+      "filename": "RPIP-21.md",
+      "title": "Understanding oDAO Vote Edge Case",
+      "description": "Understanding the edge case where the oDAO can pass certain votes below consensus",
+      "author": "Valdorff (@Valdorff)",
+      "status": "Final",
+      "type": "Informational",
+      "category": null,
+      "created": "2023-04-14",
+      "requires": [],
+      "discussionsTo": "https://dao.rocketpool.net/t/avoid-odao-vote-edge-case/1657",
+      "voteTo": null,
+      "voteDate": null,
+      "voteResult": null,
+      "abstract": "Issue 5.10 in the Consensys Review of Atlas provides a potential for oDAO votes to pass without a proper consensus. This issue was misunderstood by community members (including the author of this RPIP) and led to an RPIP that was based on the misunderstanding (readable in the git history for RPIP-21). This RPIP will n…",
+      "tags": [
+        "Smartnode",
+        "oDAO"
+      ],
+      "url": "https://rpips.rocketpool.net/RPIPs/RPIP-21",
+      "githubUrl": "https://github.com/rocket-pool/RPIPs/blob/main/RPIPs/RPIP-21.md"
+    },
+    {
+      "number": 20,
+      "filename": "RPIP-20.md",
+      "title": "Updated Incentive Management Committee Charter",
+      "description": "Supersedes RPIP-11; describes what the Incentives Management Committee is for and how it will execute",
+      "author": "Valdorff (@Valdorff)",
+      "status": "Final",
+      "type": "Meta",
+      "category": null,
+      "created": "2023-04-17",
+      "requires": [
+        "RPIP-10"
+      ],
+      "discussionsTo": "https://dao.rocketpool.net/t/add-an-rpl-related-goal-to-imc-charter/1656/",
+      "voteTo": "https://vote.rocketpool.net/#/proposal/0x78fb23da34837170bb182f21fb57e4a023f7c52c1379751e824a348467f96a65",
+      "voteDate": "2023-05-16",
+      "voteResult": "Passed",
+      "abstract": "There is broad agreement on the need for liquidity incentives that @knoshua outlines in the Liquidity Incentives forum post. We would like to suggest an outline for an Incentives Management Committee (hereafter IMC) outlining guiding principles and governance. Please see RPIP-10 for governance details that apply to al…",
+      "tags": [
+        "pDAO"
+      ],
+      "url": "https://rpips.rocketpool.net/RPIPs/RPIP-20",
+      "githubUrl": "https://github.com/rocket-pool/RPIPs/blob/main/RPIPs/RPIP-20.md"
+    },
+    {
+      "number": 19,
+      "filename": "RPIP-19.md",
+      "title": "oDAO Health Clarity",
+      "description": "Short and long term improvements for oDAO health clarity",
+      "author": "Valdorff (@Valdorff)",
+      "status": "Final",
+      "type": "Protocol",
+      "category": "Core",
+      "created": "2023-04-17",
+      "requires": [],
+      "discussionsTo": "https://dao.rocketpool.net/t/make-odao-health-clearer/1658/6",
+      "voteTo": "https://vote.rocketpool.net/#/proposal/0x97bfb339281d0bf2f88d6a929ed0f7df1d575de002f15f5c00db2bfab852549d",
+      "voteDate": "2023-05-16",
+      "voteResult": "Passed",
+      "abstract": "Clearer oDAO performance metrics will help oDAO members better take action to improve when warranted, and also allow for monitoring and accountability (from both other oDAO members and the community at large).",
+      "tags": [
+        "oDAO"
+      ],
+      "url": "https://rpips.rocketpool.net/RPIPs/RPIP-19",
+      "githubUrl": "https://github.com/rocket-pool/RPIPs/blob/main/RPIPs/RPIP-19.md"
+    },
+    {
+      "number": 18,
+      "filename": "RPIP-18.md",
+      "title": "Updating of Grants Management Committee",
+      "description": "Replaces RPIP-15, which described the guiding principles, selection of, operation of, and governance of the Grants and Bounties Management Committee.",
+      "author": "Calurduran (@dafuerstman), Valdorff (@Valdorff)",
+      "status": "Obsolete",
+      "type": "Meta",
+      "category": null,
+      "created": "2023-01-23",
+      "requires": [],
+      "discussionsTo": "https://dao.rocketpool.net/t/rpip-modifying-operations-of-gmc/1448",
+      "voteTo": "https://vote.rocketpool.net/#/proposal/0x75ca9e35555150c713e332d585b9fdf7185c9cf4222ad705459b30cf6d6bb7fb",
+      "voteDate": "2023-02-12",
+      "voteResult": "Passed",
+      "abstract": "RPIP-10 sets aside 30% of the pDAO budget for Grants and Bounties. The details of the mechanics of awarding grants and bounties were discussed in a forum post and in the Grants thread on the Discord Governance channel. Based on that previous work, we would like to suggest an outline for a Grants and Bounties Managemen…",
+      "tags": [
+        "pDAO"
+      ],
+      "url": "https://rpips.rocketpool.net/RPIPs/RPIP-18",
+      "githubUrl": "https://github.com/rocket-pool/RPIPs/blob/main/RPIPs/RPIP-18.md"
+    },
+    {
+      "number": 17,
+      "filename": "RPIP-17.md",
+      "title": "Self-limiting Rocket Pool",
+      "description": "",
+      "author": "Valdorff (@Valdorff)",
+      "status": "Final",
+      "type": "Meta",
+      "category": null,
+      "created": "2022-10-15",
+      "requires": [],
+      "discussionsTo": "https://dao.rocketpool.net/t/self-limiting-principles/1396/17",
+      "voteTo": "https://vote.rocketpool.net/#/proposal/0x9e093dea49dee9d1b3e43dbb6e0d8735149c5fde6ef703620970129b81d0f7f8",
+      "voteDate": "2023-02-12",
+      "voteResult": "Passed",
+      "abstract": "This proposal lays out a set of planned actions to take in response to both degree of dominance and the staking environment at the time. We believe it's best to capture our ethos early in a concrete form to make it last well into the future.",
+      "tags": [
+        "pDAO"
+      ],
+      "url": "https://rpips.rocketpool.net/RPIPs/RPIP-17",
+      "githubUrl": "https://github.com/rocket-pool/RPIPs/blob/main/RPIPs/RPIP-17.md"
+    },
+    {
+      "number": 16,
+      "filename": "RPIP-16.md",
+      "title": "Change Protocol Settings for Atlas",
+      "description": "Increase deposit pool maximum and decrease ETH held in the rETH contract",
+      "author": "Ken Smith (@htimsk), Valdorff (@Valdorff), Darren Langley (@darrenlangley)",
+      "status": "Final",
+      "type": "Protocol",
+      "category": "Core",
+      "created": "2023-01-17",
+      "requires": [],
+      "discussionsTo": "https://dao.rocketpool.net/t/proposed-protocol-settings-for-atlas-release/1367",
+      "voteTo": "https://vote.rocketpool.net/#/proposal/0xb1b8db4282578624209d7c2b766c879833d3ba321dfec639487e2a8c69fc1eb3",
+      "voteDate": "2023-02-12",
+      "voteResult": "Passed",
+      "abstract": "This proposal is to modify two settings after the upcoming Atlas release, leading up to Ethereum's release of withdrawals.",
+      "tags": [
+        "rETH",
+        "pDAO"
+      ],
+      "url": "https://rpips.rocketpool.net/RPIPs/RPIP-16",
+      "githubUrl": "https://github.com/rocket-pool/RPIPs/blob/main/RPIPs/RPIP-16.md"
+    },
+    {
+      "number": 15,
+      "filename": "RPIP-15.md",
+      "title": "Creation of Grants and Bounties Management Committee",
+      "description": "Describes the guiding principles, selection of, operation of, and governance of the Grants and Bounties Management Committee.",
+      "author": "Calurduran (@dafuerstman), Valdorff (@Valdorff)",
+      "status": "Obsolete",
+      "type": "Meta",
+      "category": null,
+      "created": "2022-09-18",
+      "requires": [],
+      "discussionsTo": "https://dao.rocketpool.net/t/grants-and-bounties-rpip/1064",
+      "voteTo": "https://vote.rocketpool.net/#/proposal/0x7cc60bb1bbc5f0fc061e65e1f5fc4ca23adbe9b353c6edece2ec6860b4101860",
+      "voteDate": "2022-10-11",
+      "voteResult": "Passed",
+      "abstract": "RPIP-10 sets aside 30% of the pDAO budget for Grants and Bounties. The details of the mechanics of awarding grants and bounties were discussed in a forum post and in the Grants thread on the Discord Governance channel. Based on that previous work, we would like to suggest an outline for a Grants and Bounties Managemen…",
+      "tags": [
+        "pDAO"
+      ],
+      "url": "https://rpips.rocketpool.net/RPIPs/RPIP-15",
+      "githubUrl": "https://github.com/rocket-pool/RPIPs/blob/main/RPIPs/RPIP-15.md"
+    },
+    {
+      "number": 14,
+      "filename": "RPIP-14.md",
+      "title": "Temporary pDAO Guardian Reassignment",
+      "description": "Temporarily reassign pDAO guardian from dev team to oDAO",
+      "author": "Mike Leach (@VVander)",
+      "status": "Final",
+      "type": "Meta",
+      "category": null,
+      "created": "2022-09-07",
+      "requires": [],
+      "discussionsTo": "https://dao.rocketpool.net/t/proposal-for-temporary-pdao-guardian-reassignment/1024",
+      "voteTo": null,
+      "voteDate": null,
+      "voteResult": null,
+      "abstract": "Currently, the pDAO guardian is held solely by Rocket Pool Pty Ltd. In an effort to increase security, this proposal suggests a temporary reassignment of the pDAO guardianship to a multi-sig controlled by the oDAO members until the pDAO is designed and developed more thoroughly.",
+      "tags": [
+        "pDAO",
+        "oDAO",
+        "Security"
+      ],
+      "url": "https://rpips.rocketpool.net/RPIPs/RPIP-14",
+      "githubUrl": "https://github.com/rocket-pool/RPIPs/blob/main/RPIPs/RPIP-14.md"
+    },
+    {
+      "number": 13,
+      "filename": "RPIP-13.md",
+      "title": "Supernodes (SaaS)",
+      "description": "A native Staking-as-a-Service platform",
+      "author": "Kane Wallmann (@kanewallmann)",
+      "status": "Stagnant",
+      "type": "Protocol",
+      "category": "Core",
+      "created": "2023-09-01",
+      "requires": [],
+      "discussionsTo": "https://dao.rocketpool.net/t/atlas-discussion/997",
+      "voteTo": null,
+      "voteDate": null,
+      "voteResult": null,
+      "abstract": "The SaaS system is an addon to Rocket Pool to support the creation of Staking-as-a-Service products on top of the protocol. The SaaS system will introduce the new concept of a \"supernode\" which is a special type of node operator that is controlled via a smart contract. Supernodes will allow 4 entities to come together…",
+      "tags": [
+        "NO"
+      ],
+      "url": "https://rpips.rocketpool.net/RPIPs/RPIP-13",
+      "githubUrl": "https://github.com/rocket-pool/RPIPs/blob/main/RPIPs/RPIP-13.md"
+    },
+    {
+      "number": 12,
+      "filename": "RPIP-12.md",
+      "title": "Atlas Update",
+      "description": "Describes the features that will be included in the upcoming Atlas update.",
+      "author": "Valdorff (@Valdorff), Kane Wallmann (@kanewallmann)",
+      "status": "Stagnant",
+      "type": "Protocol",
+      "category": "Core",
+      "created": "2022-08-31",
+      "requires": [
+        "RPIP-8",
+        "RPIP-13"
+      ],
+      "discussionsTo": "https://dao.rocketpool.net/t/atlas-discussion/997",
+      "voteTo": null,
+      "voteDate": null,
+      "voteResult": null,
+      "abstract": "The team has been working on several features for the upcoming Atlas update. We are looking to define the high level features that the community is looking for as part of this update. As there are multiple significant features, they'll each get their own subsection within the Specification, Implementation, and Securit…",
+      "tags": [
+        "pDAO"
+      ],
+      "url": "https://rpips.rocketpool.net/RPIPs/RPIP-12",
+      "githubUrl": "https://github.com/rocket-pool/RPIPs/blob/main/RPIPs/RPIP-12.md"
+    },
+    {
+      "number": 11,
+      "filename": "RPIP-11.md",
+      "title": "Incentive Management Committee Charter",
+      "description": "Describes what the Incentives Management Committee is for and how it will execute",
+      "author": "jasperthegovghost (@jasperthefriendlyghost), Valdorff (@Valdorff)",
+      "status": "Obsolete",
+      "type": "Meta",
+      "category": null,
+      "created": "2022-08-09",
+      "requires": [
+        "RPIP-10"
+      ],
+      "discussionsTo": "https://dao.rocketpool.net/t/pdao-liquidity-committee-and-budget-proposal/895",
+      "voteTo": "https://vote.rocketpool.net/#/proposal/0x22a49c5384815358512fc8092da06f8f7e129fec6613a38f916ee8b17703014c",
+      "voteDate": "2022-08-25",
+      "voteResult": "Passed",
+      "abstract": "There is broad agreement on the need for liquidity incentives that @knoshua outlines in the Liquidity Incentives forum post. We would like to suggest an outline for an Incentives Management Committee (hereafter IMC) outlining guiding principles and governance. Please see RPIP-10 for governance details that apply to al…",
+      "tags": [
+        "pDAO"
+      ],
+      "url": "https://rpips.rocketpool.net/RPIPs/RPIP-11",
+      "githubUrl": "https://github.com/rocket-pool/RPIPs/blob/main/RPIPs/RPIP-11.md"
+    },
+    {
+      "number": 10,
+      "filename": "RPIP-10.md",
+      "title": "pDAO Budget Allocation",
+      "description": "Describes the planned usage of pDAO budget moving forward",
+      "author": "jasperthegovghost (@jasperthefriendlyghost), Valdorff (@Valdorff)",
+      "status": "Living",
+      "type": "Meta",
+      "category": null,
+      "created": "2022-08-09",
+      "requires": [],
+      "discussionsTo": "https://dao.rocketpool.net/t/pdao-liquidity-committee-and-budget-proposal/895",
+      "voteTo": "https://vote.rocketpool.net/#/proposal/0x2c1cf6c335ee8f07cc955133b6e0c5f7e6bc3fd0676c4d06d32f678c06ab3a0e",
+      "voteDate": "2025-10-24",
+      "voteResult": "Passed",
+      "abstract": "This RPIP provides a split for incoming funds, describes what will be done with existing funds, describes how spending will be tracked and describes how current reserves and future income may be reapportioned by the pDAO.",
+      "tags": [
+        "pDAO"
+      ],
+      "url": "https://rpips.rocketpool.net/RPIPs/RPIP-10",
+      "githubUrl": "https://github.com/rocket-pool/RPIPs/blob/main/RPIPs/RPIP-10.md"
+    },
+    {
+      "number": 9,
+      "filename": "RPIP-9.md",
+      "title": "Increase Deposit Pool Limit",
+      "description": "Increase the Rocket Pool Deposit Pool Limit to 5K ETH",
+      "author": "Ken Smith (@htimsk), Darren Langley (@darrenlangley)",
+      "status": "Final",
+      "type": "Protocol",
+      "category": "Core",
+      "created": "2022-08-09",
+      "requires": [],
+      "discussionsTo": "https://dao.rocketpool.net/t/proposal-to-increase-the-deposit-pool-dp-limit/817",
+      "voteTo": "https://vote.rocketpool.net/#/proposal/0x33371906e23940bf3272e3297965374eeb6d124ea524ff7351f468b009bca423",
+      "voteDate": "2022-08-16",
+      "voteResult": "Passed",
+      "abstract": "This proposal simply increases the Protocol DAO setting that controls the limit on the amount of waiting ETH that can be present in the deposit pool.",
+      "tags": [
+        "rETH",
+        "pDAO"
+      ],
+      "url": "https://rpips.rocketpool.net/RPIPs/RPIP-9",
+      "githubUrl": "https://github.com/rocket-pool/RPIPs/blob/main/RPIPs/RPIP-9.md"
+    },
+    {
+      "number": 8,
+      "filename": "RPIP-8.md",
+      "title": "LEB8s",
+      "description": "A new Lower ETH Bond size of minipool with 8 ETH from the node operator",
+      "author": "Valdorff (@Valdorff)",
+      "status": "Final",
+      "type": "Protocol",
+      "category": "Core",
+      "created": "2022-08-05",
+      "requires": [],
+      "discussionsTo": "https://dao.rocketpool.net/t/leb8-discussion-thread/899",
+      "voteTo": null,
+      "voteDate": null,
+      "voteResult": null,
+      "abstract": "This proposal: - Creates a new type of minipool that is launched with 8 Node Operator ETH. - Sets commission for new minipools to 14% on matched protocol ETH. - Establishes that the minimum RPL stake to launch a minipool or receive RPL rewards is 10% of matched protocol ETH on a per-node basis. - \\<Line to be added ba…",
+      "tags": [
+        "NO",
+        "RPL",
+        "pDAO"
+      ],
+      "url": "https://rpips.rocketpool.net/RPIPs/RPIP-8",
+      "githubUrl": "https://github.com/rocket-pool/RPIPs/blob/main/RPIPs/RPIP-8.md"
+    },
+    {
+      "number": 7,
+      "filename": "RPIP-7.md",
+      "title": "Withdrawal Address Escrow",
+      "description": "A smart contract to govern Rocket Pool rewards and distribute RPL and ETH to separate parties.",
+      "author": "BrassLion (@BrassLion)",
+      "status": "Stagnant",
+      "type": "Protocol",
+      "category": "RPRC",
+      "created": "2022-04-16",
+      "requires": [],
+      "discussionsTo": "https://dao.rocketpool.net/t/withdrawal-address-splitter-contract/563",
+      "voteTo": null,
+      "voteDate": null,
+      "voteResult": null,
+      "abstract": "There is a demand for parties to stake ETH with Rocket Pool without it necessary to take a position in RPL. There is also a demand from parties uninterested with running a Rocket Pool node to be able to loan unstaked RPL to other parties and earn yield on their loaned RPL. This RPIP proposes an escrow smart contract,…",
+      "tags": [
+        "RPL"
+      ],
+      "url": "https://rpips.rocketpool.net/RPIPs/RPIP-7",
+      "githubUrl": "https://github.com/rocket-pool/RPIPs/blob/main/RPIPs/RPIP-7.md"
+    },
+    {
+      "number": 6,
+      "filename": "RPIP-6.md",
+      "title": "Unethbonded Minipools",
+      "description": "",
+      "author": "Ken Smith (@htimsk) <shtimseht@gmail.com>",
+      "status": "Stagnant",
+      "type": "Protocol",
+      "category": "Core",
+      "created": "2022-04-14",
+      "requires": [],
+      "discussionsTo": "https://dao.rocketpool.net/t/unethbonded-ueb-minipools/447",
+      "voteTo": null,
+      "voteDate": null,
+      "voteResult": null,
+      "abstract": "This proposal creates the ability for RP minipools backed solely by 1 ETH and 16.6 ETH worth of RPL. This will allow NO who have a higher percentage of RPL staked to leverage that for greater ETH return by using that RPL as collateral for an unETH-bonded (UEB) minipool. These minipools will have a commission of approx…",
+      "tags": [
+        "rETH",
+        "NO",
+        "RPL",
+        "pDAO"
+      ],
+      "url": "https://rpips.rocketpool.net/RPIPs/RPIP-6",
+      "githubUrl": "https://github.com/rocket-pool/RPIPs/blob/main/RPIPs/RPIP-6.md"
+    },
+    {
+      "number": 5,
+      "filename": "RPIP-5.md",
+      "title": "Protocol Governance",
+      "description": "",
+      "author": "Mike Leach (@VVander) <mike@bamboofin.tech>",
+      "status": "Living",
+      "type": "Informational",
+      "category": null,
+      "created": "2022-03-21",
+      "requires": [],
+      "discussionsTo": null,
+      "voteTo": null,
+      "voteDate": null,
+      "voteResult": null,
+      "abstract": "Rocket Pool governance is divided into three distinct DAO units, each with their own duties: the Oracle DAO (oDAO), the Protocol DAO (pDAO), and the Rocket Pool community DAO (RPDAO). This document describes these organizations, their purpose, and their operations at a high level. For a more technical overview of Rock…",
+      "tags": [
+        "pDAO",
+        "oDAO"
+      ],
+      "url": "https://rpips.rocketpool.net/RPIPs/RPIP-5",
+      "githubUrl": "https://github.com/rocket-pool/RPIPs/blob/main/RPIPs/RPIP-5.md"
+    },
+    {
+      "number": 4,
+      "filename": "RPIP-4.md",
+      "title": "Community Resolutions and Voting",
+      "description": "",
+      "author": "Mike Leach (@VVander)",
+      "status": "Final",
+      "type": "Meta",
+      "category": null,
+      "created": "2022-03-21",
+      "requires": [],
+      "discussionsTo": "https://dao.rocketpool.net/t/snapshot-voting/400",
+      "voteTo": "https://vote.rocketpool.net/#/proposal/0x5117a6c5d33957821008338e7e628e5cf00c46602530c1545864eabf9fe1ec20",
+      "voteDate": "2022-09-06",
+      "voteResult": "Passed",
+      "abstract": "The Rocket Pool community at large agrees to use Snapshot voting for governance proposals via the snapshot.org platform. Snapshot votes which pass mean their proposals are immediately adopted and the RP DAO will endeavor to enact them as soon as reasonably possible. This proposal is not related to the protocol DAO (pD…",
+      "tags": [
+        "pDAO"
+      ],
+      "url": "https://rpips.rocketpool.net/RPIPs/RPIP-4",
+      "githubUrl": "https://github.com/rocket-pool/RPIPs/blob/main/RPIPs/RPIP-4.md"
+    },
+    {
+      "number": 3,
+      "filename": "RPIP-3.md",
+      "title": "SaaS Provider Standard",
+      "description": "",
+      "author": "Mike Leach (@VVander) <mike@bamboofin.tech>",
+      "status": "Stagnant",
+      "type": "Protocol",
+      "category": "RPRC",
+      "created": "2022-03-19",
+      "requires": [],
+      "discussionsTo": "https://discord.com/channels/405159462932971535/937053845610180628/956263874733174884",
+      "voteTo": null,
+      "voteDate": null,
+      "voteResult": null,
+      "abstract": "The following provides a standard API for Rocket Pool SaaS provider contracts. RPRC-3 allows clients to stake ETH and requires providers to supply RPL collateral. Variations on this standard allow for assessing additional fees, such as fees to cover validator creation costs, or additional functionality such as returni…",
+      "tags": [
+        "rETH",
+        "RPL"
+      ],
+      "url": "https://rpips.rocketpool.net/RPIPs/RPIP-3",
+      "githubUrl": "https://github.com/rocket-pool/RPIPs/blob/main/RPIPs/RPIP-3.md"
+    },
+    {
+      "number": 2,
+      "filename": "RPIP-2.md",
+      "title": "Rocket Pool Design Specification",
+      "description": "",
+      "author": "Mike Leach (@VVander) <mike@bamboofin.tech>",
+      "status": "Stagnant",
+      "type": "Informational",
+      "category": null,
+      "created": "2022-03-17",
+      "requires": [],
+      "discussionsTo": "https://dao.rocketpool.net/t/rpip-2-formalizing-protocol-changes/367",
+      "voteTo": null,
+      "voteDate": null,
+      "voteResult": null,
+      "abstract": "Rocket Pool Design Specification",
+      "tags": [
+        "pDAO"
+      ],
+      "url": "https://rpips.rocketpool.net/RPIPs/RPIP-2",
+      "githubUrl": "https://github.com/rocket-pool/RPIPs/blob/main/RPIPs/RPIP-2.md"
+    },
+    {
+      "number": 1,
+      "filename": "RPIP-1.md",
+      "title": "RPIP Purpose and Guidelines",
+      "description": "",
+      "author": "Mike Leach (@VVander), Valdorff (@Valdorff)",
+      "status": "Living",
+      "type": "Meta",
+      "category": null,
+      "created": "2022-03-17",
+      "requires": [],
+      "discussionsTo": "https://dao.rocketpool.net/t/rpip-1-formalizing-protocol-changes/367",
+      "voteTo": null,
+      "voteDate": null,
+      "voteResult": null,
+      "abstract": "Summary: What is an RPIP?",
+      "tags": [
+        "pDAO"
+      ],
+      "url": "https://rpips.rocketpool.net/RPIPs/RPIP-1",
+      "githubUrl": "https://github.com/rocket-pool/RPIPs/blob/main/RPIPs/RPIP-1.md"
+    }
+  ],
+  "transitions": [
+    {
+      "rpip": 37,
+      "title": "Protocol Development",
+      "date": "2026-12-10T14:37:17+10:00",
+      "commitSha": "777e96d",
+      "commitUrl": "https://github.com/rocket-pool/RPIPs/commit/777e96d1d09133cecdca20598719443c6d1a718d",
+      "fromStatus": "Final",
+      "toStatus": "Obsolete",
+      "message": "Finalise RPIP-88"
+    },
+    {
+      "rpip": 88,
+      "title": "Protocol Development",
+      "date": "2026-12-10T14:37:17+10:00",
+      "commitSha": "777e96d",
+      "commitUrl": "https://github.com/rocket-pool/RPIPs/commit/777e96d1d09133cecdca20598719443c6d1a718d",
+      "fromStatus": "Draft",
+      "toStatus": "Final",
+      "message": "Finalise RPIP-88"
+    },
+    {
+      "rpip": 89,
+      "title": "Powers and Authorities in Rocket Pool",
+      "date": "2026-11-04T23:22:54-06:00",
+      "commitSha": "5cbb3df",
+      "commitUrl": "https://github.com/rocket-pool/RPIPs/commit/5cbb3dfb591325343d9cd1fa4cf4a2ab2dae3047",
+      "fromStatus": "Draft",
+      "toStatus": "Final",
+      "message": "Finalize RPIP-89"
+    },
+    {
+      "rpip": 89,
+      "title": "Powers and Authorities in Rocket Pool",
+      "date": "2026-11-04T23:20:37-06:00",
+      "commitSha": "6621a97",
+      "commitUrl": "https://github.com/rocket-pool/RPIPs/commit/6621a970d0d7a705d80e4c7c63d42d31e2fb3b48",
+      "fromStatus": null,
+      "toStatus": "Draft",
+      "message": "Assign number to RPIP-89"
+    },
+    {
+      "rpip": 88,
+      "title": "Protocol Development",
+      "date": "2026-10-26T22:08:55+01:00",
+      "commitSha": "1c9c886",
+      "commitUrl": "https://github.com/rocket-pool/RPIPs/commit/1c9c88637c7de558ed9f91fd021174459e916243",
+      "fromStatus": null,
+      "toStatus": "Draft",
+      "message": "Assign88 (#413)"
+    },
+    {
+      "rpip": 83,
+      "title": "Increase Megapool Bond Requirements",
+      "date": "2026-10-26T21:58:31+01:00",
+      "commitSha": "07c826e",
+      "commitUrl": "https://github.com/rocket-pool/RPIPs/commit/07c826e3a4cff170eebc4fdd4d056495f2c3deda",
+      "fromStatus": "Draft",
+      "toStatus": "Stagnant",
+      "message": "Change status from Draft to Stagnant (#410)"
+    },
+    {
+      "rpip": 71,
+      "title": "rETH Withdrawal liquidity via EIP-7002",
+      "date": "2026-10-21T08:40:52+02:00",
+      "commitSha": "3e7d364",
+      "commitUrl": "https://github.com/rocket-pool/RPIPs/commit/3e7d3645000bc94cf751e47a6d2135307eb2ea10",
+      "fromStatus": "Draft",
+      "toStatus": "Review",
+      "message": "Change status from Draft to Review"
+    },
+    {
+      "rpip": 85,
+      "title": "On-Chain Signal Voting",
+      "date": "2026-10-19T10:14:37+02:00",
+      "commitSha": "fcbc2ae",
+      "commitUrl": "https://github.com/rocket-pool/RPIPs/commit/fcbc2ae8c178b1479741e58216c36fdc128858dc",
+      "fromStatus": "Draft",
+      "toStatus": "Stagnant",
+      "message": "Change RPIP status to Stagnant"
+    },
+    {
+      "rpip": 87,
+      "title": "pDAO Parameter Guardrail Revisions",
+      "date": "2026-09-10T13:24:28+02:00",
+      "commitSha": "192e9bb",
+      "commitUrl": "https://github.com/rocket-pool/RPIPs/commit/192e9bb3ac419388671934bff9836b80f09d9a8b",
+      "fromStatus": "Draft",
+      "toStatus": "Review",
+      "message": "Review RPIP-87"
+    },
+    {
+      "rpip": 82,
+      "title": "Enable pDAO Spending of ETH and ERC-20",
+      "date": "2026-09-10T13:10:11+02:00",
+      "commitSha": "4e47ba9",
+      "commitUrl": "https://github.com/rocket-pool/RPIPs/commit/4e47ba97c27c31a3c306d3a51148d023960ada98",
+      "fromStatus": "Draft",
+      "toStatus": "Review",
+      "message": "RPIP-82 Review"
+    },
+    {
+      "rpip": 79,
+      "title": "Faster Withdrawal Credentials Check",
+      "date": "2026-09-09T14:36:54+02:00",
+      "commitSha": "cefa9c4",
+      "commitUrl": "https://github.com/rocket-pool/RPIPs/commit/cefa9c4004c2a3e21f009c79eab205ae1bd404da",
+      "fromStatus": "Draft",
+      "toStatus": "Review",
+      "message": "RPIP-79 Review"
+    },
+    {
+      "rpip": 80,
+      "title": "Exit Requests, Triggering Exits, and Minipool Penalties",
+      "date": "2026-09-08T17:42:16+02:00",
+      "commitSha": "39eb51f",
+      "commitUrl": "https://github.com/rocket-pool/RPIPs/commit/39eb51fea331ba6c57552f660450fd7963592737",
+      "fromStatus": "Draft",
+      "toStatus": "Review",
+      "message": "RPIP-80 Review"
+    },
+    {
+      "rpip": 73,
+      "title": "rETH Protection From Underperforming Nodes",
+      "date": "2026-09-08T16:07:46+02:00",
+      "commitSha": "d636dac",
+      "commitUrl": "https://github.com/rocket-pool/RPIPs/commit/d636dac1ac01b748c90345102f49f5ac1fd80b56",
+      "fromStatus": "Draft",
+      "toStatus": "Review",
+      "message": "Set to Review, add Guardrail, better wording"
+    },
+    {
+      "rpip": 84,
+      "title": "pDAO Signaling Governance",
+      "date": "2026-08-22T22:01:16-05:00",
+      "commitSha": "7a7f120",
+      "commitUrl": "https://github.com/rocket-pool/RPIPs/commit/7a7f120cc07ed5e83e02427e72da56bac6c487b3",
+      "fromStatus": "Final",
+      "toStatus": "Living",
+      "message": "Update RPIP-84 to Passed and Living"
+    },
+    {
+      "rpip": 84,
+      "title": "pDAO Signaling Governance",
+      "date": "2026-08-03T09:59:19+02:00",
+      "commitSha": "65933a2",
+      "commitUrl": "https://github.com/rocket-pool/RPIPs/commit/65933a20f493884a800710d4d81e1e94b9b1b744",
+      "fromStatus": "Review",
+      "toStatus": "Final",
+      "message": "Finalize 84 (#397)"
+    },
+    {
+      "rpip": 87,
+      "title": "pDAO Parameter Guardrail Revisions",
+      "date": "2026-07-29T14:06:02-05:00",
+      "commitSha": "030b43c",
+      "commitUrl": "https://github.com/rocket-pool/RPIPs/commit/030b43c7e580f7fca7e7e2f4ab96139aa022794c",
+      "fromStatus": null,
+      "toStatus": "Draft",
+      "message": "Assign number to RPIP-87"
+    },
+    {
+      "rpip": 86,
+      "title": "Saturn 2 Upgrade",
+      "date": "2026-07-29T13:09:09-05:00",
+      "commitSha": "939d7ac",
+      "commitUrl": "https://github.com/rocket-pool/RPIPs/commit/939d7acf25d1a209ad1bb747fb4b7b8f37cb2aff",
+      "fromStatus": null,
+      "toStatus": "Living",
+      "message": "Assign number to RPIP-86"
+    },
+    {
+      "rpip": 85,
+      "title": "On-Chain Signal Voting",
+      "date": "2026-07-29T12:51:34-05:00",
+      "commitSha": "0614309",
+      "commitUrl": "https://github.com/rocket-pool/RPIPs/commit/0614309970b5862db9758dbcee02dba7aee5e3d1",
+      "fromStatus": null,
+      "toStatus": "Draft",
+      "message": "Assign number to RPIP-85"
+    },
+    {
+      "rpip": 84,
+      "title": "pDAO Signaling Governance",
+      "date": "2026-07-28T13:39:20-05:00",
+      "commitSha": "15cc918",
+      "commitUrl": "https://github.com/rocket-pool/RPIPs/commit/15cc91860cfd06711c1cc1bc3798a8d6dc61b634",
+      "fromStatus": "Draft",
+      "toStatus": "Review",
+      "message": "Marked for Review. cleanup and community input."
+    },
+    {
+      "rpip": 25,
+      "title": "RPL Inflation Allocation",
+      "date": "2026-07-15T16:44:08-05:00",
+      "commitSha": "2e6e246",
+      "commitUrl": "https://github.com/rocket-pool/RPIPs/commit/2e6e24694ae8ae7d4c1d8ff8ba50885eb9b79c0f",
+      "fromStatus": "Final",
+      "toStatus": "Living",
+      "message": "Updated values for RPIP-81 and added previous changes that were never recorded in these documents"
+    },
+    {
+      "rpip": 83,
+      "title": "Increase Megapool Bond Requirements",
+      "date": "2026-06-08T08:12:12-05:00",
+      "commitSha": "3850566",
+      "commitUrl": "https://github.com/rocket-pool/RPIPs/commit/38505667f9c4154d56fce5238d04035e75a4b45d",
+      "fromStatus": null,
+      "toStatus": "Draft",
+      "message": "Assign number to RPIP-83"
+    },
+    {
+      "rpip": 82,
+      "title": "Enable pDAO Spending of ETH and ERC-20",
+      "date": "2026-06-08T08:02:47-05:00",
+      "commitSha": "c174422",
+      "commitUrl": "https://github.com/rocket-pool/RPIPs/commit/c1744220f8f3585df8f39c0458c713a6d1ba6b3b",
+      "fromStatus": null,
+      "toStatus": "Draft",
+      "message": "Assign number to RPIP-82"
+    },
+    {
+      "rpip": 81,
+      "title": "Rebalance RPL Inflation for Protocol Funding",
+      "date": "2026-06-01T18:01:31+02:00",
+      "commitSha": "54f63b7",
+      "commitUrl": "https://github.com/rocket-pool/RPIPs/commit/54f63b76efab16c45a77925ba84b7c0893ac0fcc",
+      "fromStatus": "Review",
+      "toStatus": "Final",
+      "message": "Finalize RPIP-81"
+    },
+    {
+      "rpip": 80,
+      "title": "Exit Requests, Triggering Exits, and Minipool Penalties",
+      "date": "2026-05-10T23:46:38-05:00",
+      "commitSha": "a925c5c",
+      "commitUrl": "https://github.com/rocket-pool/RPIPs/commit/a925c5c787daa67135d7a3501fa68d172f10e8a9",
+      "fromStatus": null,
+      "toStatus": "Draft",
+      "message": "Assign number to RPIP-80"
+    },
+    {
+      "rpip": 79,
+      "title": "Faster Withdrawal Credentials Check",
+      "date": "2026-04-19T14:29:12-07:00",
+      "commitSha": "e096e6c",
+      "commitUrl": "https://github.com/rocket-pool/RPIPs/commit/e096e6cebe72276a5c211f8b58330848eb906280",
+      "fromStatus": null,
+      "toStatus": "Draft",
+      "message": "Rename rpip-faster_wc_check.md to RPIP-79.md"
+    },
+    {
+      "rpip": 77,
+      "title": "Set Smart Node Default to Use Latest Delegate for Minipools",
+      "date": "2026-01-21T15:26:52-06:00",
+      "commitSha": "9aec460",
+      "commitUrl": "https://github.com/rocket-pool/RPIPs/commit/9aec460c1588b4d255cf24d391e0d6c6445f90a8",
+      "fromStatus": "Review",
+      "toStatus": "Final",
+      "message": "Set RPIP-77 to Final"
+    },
+    {
+      "rpip": 77,
+      "title": "Set Smart Node Default to Use Latest Delegate for Minipools",
+      "date": "2026-01-21T15:07:42-06:00",
+      "commitSha": "1b11e6b",
+      "commitUrl": "https://github.com/rocket-pool/RPIPs/commit/1b11e6b3cfa4fd334ea6ddb4c01f91b63918ec19",
+      "fromStatus": "Draft",
+      "toStatus": "Review",
+      "message": "Update RPIP-77 status to Review"
+    },
+    {
+      "rpip": 78,
+      "title": "Increase Deposit Pool Maximum",
+      "date": "2026-01-15T06:52:39-06:00",
+      "commitSha": "084ff4d",
+      "commitUrl": "https://github.com/rocket-pool/RPIPs/commit/084ff4d39c39ac58a92a83789919698b0db880ea",
+      "fromStatus": "Draft",
+      "toStatus": "Final",
+      "message": "Set RPIP-78 to Final Also improve grammar and add discussions-to link"
+    },
+    {
+      "rpip": 10,
+      "title": "pDAO Budget Allocation",
+      "date": "2025-12-24T11:42:26-05:00",
+      "commitSha": "29da920",
+      "commitUrl": "https://github.com/rocket-pool/RPIPs/commit/29da920b0ad2819632a30b52e5b05a0756404cc7",
+      "fromStatus": "Draft",
+      "toStatus": "Living",
+      "message": "Updated dates, intervals, vote status, link to roadmap, 364 day year"
+    }
+  ],
+  "openPrs": [
+    {
+      "number": 393,
+      "title": "RPIP: pDAO Parameters and Guardrails",
+      "author": "knoshua",
+      "updatedAt": "2026-07-28T19:30:09Z",
+      "url": "https://github.com/rocket-pool/RPIPs/pull/393",
+      "draft": false,
+      "tags": [
+        "pDAO",
+        "Smartnode",
+        "Megapool",
+        "Security"
+      ]
+    },
+    {
+      "number": 344,
+      "title": "RPIP-73 Saturn-compatible treegen (v11)",
+      "author": "jshufro",
+      "updatedAt": "2025-07-09T15:47:42Z",
+      "url": "https://github.com/rocket-pool/RPIPs/pull/344",
+      "draft": true,
+      "tags": [
+        "Megapool"
+      ]
+    },
+    {
+      "number": 331,
+      "title": "Ronin bridge fee",
+      "author": "Valdorff",
+      "updatedAt": "2025-04-17T03:27:35Z",
+      "url": "https://github.com/rocket-pool/RPIPs/pull/331",
+      "draft": false,
+      "tags": [
+        "pDAO"
+      ]
+    },
+    {
+      "number": 329,
+      "title": "March update",
+      "author": "shfryn",
+      "updatedAt": "2025-05-09T18:52:29Z",
+      "url": "https://github.com/rocket-pool/RPIPs/pull/329",
+      "draft": false,
+      "tags": [
+        "pDAO"
+      ]
+    },
+    {
+      "number": 313,
+      "title": "Remove balance queries from v10",
+      "author": "jshufro",
+      "updatedAt": "2024-11-22T15:32:25Z",
+      "url": "https://github.com/rocket-pool/RPIPs/pull/313",
+      "draft": true,
+      "tags": [
+        "pDAO"
+      ]
+    },
+    {
+      "number": 306,
+      "title": "Update 005-glossary.md with new terms",
+      "author": "paladin147",
+      "updatedAt": "2024-10-12T03:26:41Z",
+      "url": "https://github.com/rocket-pool/RPIPs/pull/306",
+      "draft": false,
+      "tags": [
+        "RPL"
+      ]
+    },
+    {
+      "number": 173,
+      "title": "Add initial draft of fee recipient rules RPIP",
+      "author": "xrchz",
+      "updatedAt": "2024-04-14T22:16:39Z",
+      "url": "https://github.com/rocket-pool/RPIPs/pull/173",
+      "draft": false,
+      "tags": [
+        "pDAO"
+      ]
+    },
+    {
+      "number": 160,
+      "title": "Forced exits for offline nodes via keeper mechanism",
+      "author": "VVander",
+      "updatedAt": "2024-04-10T16:17:42Z",
+      "url": "https://github.com/rocket-pool/RPIPs/pull/160",
+      "draft": false,
+      "tags": [
+        "pDAO"
+      ]
+    },
+    {
+      "number": 89,
+      "title": "RFC: Checklists",
+      "author": "LongForWisdom",
+      "updatedAt": "2025-06-30T18:10:13Z",
+      "url": "https://github.com/rocket-pool/RPIPs/pull/89",
+      "draft": true,
+      "tags": [
+        "pDAO"
+      ]
+    }
+  ]
+}
