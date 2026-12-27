@@ -1,0 +1,26 @@
+{
+  "name": "rp-rpip-watch",
+  "type": "module",
+  "version": "0.1.0",
+  "private": false,
+  "description": "Open-source, read-only bilingual (EN/VI) Rocket Pool RPIP lifecycle diff and on-chain pDAO parameter inspector.",
+  "license": "MIT",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "check": "astro check",
+    "typecheck": "tsc --noEmit",
+    "refresh": "node --experimental-strip-types scripts/refresh-data.mjs",
+    "test": "node --experimental-strip-types --test tests/*.test.ts"
+  },
+  "dependencies": {
+    "astro": "^5.7.0",
+    "@noble/hashes": "^1.7.1"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.4",
+    "@types/node": "^22.14.0",
+    "typescript": "^5.8.2"
+  }
+}
