@@ -1,10 +1,37 @@
 {
-  "generatedAt": "2026-12-30T12:02:16.349Z",
+  "generatedAt": "2026-12-31T12:32:50.268Z",
   "repo": "rocket-pool/RPIPs",
-  "headSha": "b78a342361747d679b5847ccd737bde3d49bf089",
-  "headDate": "2026-12-15T11:06:48+10:00",
-  "totalCount": 89,
+  "headSha": "0c84a087dfaaf5bef248db53c9362a8427e7fbeb",
+  "headDate": "2026-12-30T14:54:13-08:00",
+  "totalCount": 90,
   "rpips": [
+    {
+      "number": 90,
+      "filename": "RPIP-90.md",
+      "title": "Reduce Protocol Upgrade Delay",
+      "description": "Temporarily lower the protocol upgrade delay to 1 day to give more time for the PQAI upgrade.",
+      "author": "knoshua (@knoshua)",
+      "status": "Draft",
+      "type": "Protocol",
+      "category": "Core",
+      "created": "2026-12-30",
+      "requires": [
+        "RPIP-33",
+        "RPIP-60"
+      ],
+      "discussionsTo": null,
+      "voteTo": null,
+      "voteDate": null,
+      "voteResult": null,
+      "abstract": "This RPIP documents and explains on-chain pDAO proposal 15, which lowers the protocol upgrade delay parameter (upgrade.delay in rocketDAOProtocolSettingsSecurity, introduced as upgradedelay in RPIP-60) from 7 days to 1 day (86400 seconds), the lowest value allowed by its existing contract guardrail. The lowered delay…",
+      "tags": [
+        "pDAO",
+        "Smartnode",
+        "Security"
+      ],
+      "url": "https://rpips.rocketpool.net/RPIPs/RPIP-90",
+      "githubUrl": "https://github.com/rocket-pool/RPIPs/blob/main/RPIPs/RPIP-90.md"
+    },
     {
       "number": 89,
       "filename": "RPIP-89.md",
@@ -2156,6 +2183,16 @@
     }
   ],
   "transitions": [
+    {
+      "rpip": 90,
+      "title": "Reduce Protocol Upgrade Delay",
+      "date": "2026-12-30T14:34:49-08:00",
+      "commitSha": "fe3be2d",
+      "commitUrl": "https://github.com/rocket-pool/RPIPs/commit/fe3be2d1c999fc5871638fdb3b35fccb1669cc41",
+      "fromStatus": null,
+      "toStatus": "Draft",
+      "message": "Move RPIP-90 into RPIPs folder and editorial fixes"
+    },
     {
       "rpip": 37,
       "title": "Protocol Development",
